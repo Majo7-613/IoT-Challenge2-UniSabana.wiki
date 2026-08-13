@@ -15,9 +15,9 @@ El sistema monitorea en tiempo real el nivel de agua y variables meteorológicas
 * [2.1. Análisis de Restricciones de Diseño](#) *(Técnicas, económicas, ambientales, sin redes convencionales)*
 * [2.2. Arquitectura General del Sistema](#) *(Diagrama de bloques de hardware y software)*
 * [2.3. Desarrollo Teórico Modular y Criterios de Diseño](#)
-  * [2.3.1. Módulo de Sensores y Adquisición]
-  * [2.3.2. Módulo de Procesamiento y Lógica de Fusión]
-  * [2.3.3. Módulo de Notificación y Alarma In Situ] *(Visual y sonora)*
+  * [2.3.1. Módulo de Sensores y Adquisición](#)
+  * [2.3.2. Módulo de Procesamiento y Lógica de Fusión](#)
+  * [2.3.3. Módulo de Notificación y Alarma In Situ](#) *(Visual y sonora)*
 * [2.4. Diagramas UML de la Solución](#) *(Casos de uso, clases / estados de los módulos software)*
 * [2.5. Esquemático Eléctrico e Interconexiones Hardware](#)
 * [2.6. Estándares de Ingeniería Aplicados](#)
