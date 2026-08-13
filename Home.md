@@ -97,5 +97,5 @@ El proyecto propone el desarrollo de un prototipo funcional de un sistema IoT de
 
 - **Docente:** @afbeltranp
 - **Fecha límite de entregables no tangibles:** 22 de agosto de 2026
-- **Sustentación:** 24 o 27 de agosto de 2026
+- **Sustentación:** 27 de agosto de 2026
 - **Simulación:** Wokwi
