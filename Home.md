@@ -57,6 +57,7 @@ El proyecto propone el desarrollo de un prototipo funcional de un sistema IoT de
 - [5.2. Conclusiones](5.2.-Conclusiones)
 - [5.3. Retos Presentados](5.3.-Retos-Presentados)
 - [5.4. Limitaciones](5.4.-Limitaciones)
+- [5.5. Trabajo Futuro](5.5.-Trabajo-Futuro)
 
 ### 6. Gestión del Proyecto y Aprendizaje
 
