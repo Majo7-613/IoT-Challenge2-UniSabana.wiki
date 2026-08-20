@@ -57,27 +57,17 @@ El proyecto propone el desarrollo de un prototipo funcional de un sistema IoT de
 - [5.2. Conclusiones](5.2.-Conclusiones)
 - [5.3. Retos Presentados](5.3.-Retos-Presentados)
 - [5.4. Limitaciones](5.4.-Limitaciones)
-- [5.5. Trabajo Futuro](5.5.-Trabajo-Futuro)
 
 ### 6. Gestión del Proyecto y Aprendizaje
 
 - [6.1. Roles y Responsabilidades](6.1.-Roles-y-Responsabilidades)
 - [6.2. Contribuciones Individuales](6.2.-Contribuciones-Individuales)
-- [6.3. Actas de Reunión](6.3.-Actas-de-Reunión)
-- [6.4. Nuevo Conocimiento Adquirido](6.4.-Nuevo-Conocimiento-Adquirido)
 
 ### 7. Declaración de Uso de Inteligencia Artificial
 
 - [7.1. Herramientas de IA Consultadas](7.1.-Herramientas-de-IA-Consultadas)
 - [7.2. Prompts e Instrucciones](7.2.-Prompts-e-Instrucciones)
 - [7.3. Validación de las Respuestas](7.3.-Validación-de-las-Respuestas)
-
-### 8. Anexos y Recursos
-
-- [8.1. Código Fuente Documentado](8.1.-Código-Fuente-Documentado)
-- [8.2. Esquemáticos](8.2.-Esquemáticos)
-- [8.3. Video Demostrativo](8.3.-Video-Demostrativo)
-- [8.4. Material Complementario](8.4.-Material-Complementario)
 
 ### Referencias
 
