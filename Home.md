@@ -39,9 +39,8 @@
 - [4.3. Pruebas de Procesamiento y Fusión](4.3.-Pruebas-de-Procesamiento-y-Fusión)
 - [4.4. Pruebas de Alarmas](4.4.-Pruebas-de-Alarmas)
 - [4.5. Pruebas del Sistema Integrado](4.5.-Pruebas-del-Sistema-Integrado)
-- [4.6. Resultados](4.6.-Resultados)
-- [4.7. Análisis de Resultados](4.7.-Análisis-de-Resultados)
-- [4.8. Autoevaluación](4.8.-Autoevaluación)
+- [4.6. Análisis de Resultados](4.6.-Análisis-de-Resultados)
+- [4.7. Autoevaluación](4.7.-Autoevaluación)
 
 ### 5. Innovación, Conclusiones y Trabajo Futuro
 
