@@ -69,6 +69,6 @@
 
 ## Integrantes del Equipo
 
-- **Simon Martínez** — Líder de Hardware y Embebidos
-- **Pablo Tamayo** — Líder de Software y Lógica de Fusión
-- **María José Almanza Caviedes** — Líder de Documentación, Wiki y Modelo de Negocio
+* **Simón Martínez García** — Líder de Hardware y Embebidos
+* **Pablo Andrés Tamayo González** — Líder de Software y Lógica de Fusión
+* **María José Almanza Caviedes** — Líder de Documentación, Wiki y Modelo de Negocio
