@@ -1,13 +1,5 @@
 # Monitoreo IoT de Recursos Hídricos en Sabana Centro
 
-## Resumen General
-
-Proyecto desarrollado para la asignatura de **Internet de las Cosas** de la Universidad de La Sabana, periodo 2026-2.
-
-El proyecto propone el desarrollo de un prototipo funcional de un sistema IoT de bajo costo para monitorear la disponibilidad y escasez de agua en puntos críticos de suministro y almacenamiento de la región Sabana Centro, Cundinamarca, y generar alertas tempranas ante condiciones peligrosas de desabastecimiento o sequía.
-
----
-
 ## Índice General
 
 ### 1. Contextualización y Motivación
@@ -80,13 +72,4 @@ El proyecto propone el desarrollo de un prototipo funcional de un sistema IoT de
 
 - **Simon Martínez** — Líder de Hardware y Embebidos
 - **Pablo Tamayo** — Líder de Software y Lógica de Fusión
-- **María José Almanza** — Líder de Documentación, Wiki y Modelo de Negocio
-
----
-
-## Información de la Entrega
-
-- **Docente:** @afbeltranp
-- **Fecha límite de entregables no tangibles:** 22 de agosto de 2026
-- **Sustentación:** 27 de agosto de 2026
-- **Simulación:** Wokwi
+- **María José Almanza Caviedes** — Líder de Documentación, Wiki y Modelo de Negocio
