@@ -1,5 +1,16 @@
 # Monitoreo IoT de Recursos Hídricos en Sabana Centro
 
+[![Arduino](https://img.shields.io/badge/Arduino-Uno%20Rev3-blue.svg)](https://www.arduino.cc/)
+[![Simulator](https://img.shields.io/badge/Simulator-Wokwi-green.svg)](https://wokwi.com/projects/472250973807048705)
+
+Sistema embebido de bajo costo para el monitoreo ambiental e hídrico local en la región de Sabana Centro, desarrollado sobre la plataforma Arduino Uno (ATmega328P) con operación 100% *offline*. Proyecto desarrollado para el **Challenge #1** del curso de IoT en la Universidad de La Sabana.
+
+
+## Simulación - Wokwi
+
+**[Simulación en Wokwi](https://wokwi.com/projects/472250973807048705)**
+
+
 ## Índice General
 
 ### 1. Contextualización y Motivación
