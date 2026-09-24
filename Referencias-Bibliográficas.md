@@ -38,14 +38,16 @@ Las referencias siguen el formato IEEE y se numeran en el orden en que se citan 
 
 [19] R. Fielding, M. Nottingham y J. Reschke, "HTTP Semantics," IETF, RFC 9110, jun. 2022, doi: 10.17487/RFC9110.
 
-[20] C. J. Mendoza C. y A. J. Peña Q., "Reference evapotranspiration estimation by different methods for the sucroenergy sector of Colombia," *Revista Brasileira de Engenharia Agrícola e Ambiental*, vol. 25, no. 9, pp. 583–590, sep. 2021, doi: 10.1590/1807-1929/agriambi.v25n9p583-590.
+[20] NASA Glenn Research Center, "Speed of sound interactive," *Beginner's Guide to Aeronautics*, act. 26 feb. 2026. [En línea]. Disponible: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/speed-of-sound-interactive/
 
-[21] *IEEE Standard for Information Technology — Telecommunications and Information Exchange between Systems — Local and Metropolitan Area Networks — Specific Requirements — Part 11: Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications*, IEEE Std 802.11-2024, 2025.
+[21] C. J. Mendoza C. y A. J. Peña Q., "Reference evapotranspiration estimation by different methods for the sucroenergy sector of Colombia," *Revista Brasileira de Engenharia Agrícola e Ambiental*, vol. 25, no. 9, pp. 583–590, sep. 2021, doi: 10.1590/1807-1929/agriambi.v25n9p583-590.
 
-[22] NXP Semiconductors, "I2C-bus specification and user manual," UM10204, rev. 7.0, 1 oct. 2021. [En línea]. Disponible: https://www.nxp.com/docs/en/user-guide/UM10204.pdf
+[22] *IEEE Standard for Information Technology — Telecommunications and Information Exchange between Systems — Local and Metropolitan Area Networks — Specific Requirements — Part 11: Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications*, IEEE Std 802.11-2024, 2025.
 
-[23] *Audio/video, information and communication technology equipment — Part 1: Safety requirements*, IEC 62368-1:2023, International Electrotechnical Commission, 2023.
+[23] NXP Semiconductors, "I2C-bus specification and user manual," UM10204, rev. 7.0, 1 oct. 2021. [En línea]. Disponible: https://www.nxp.com/docs/en/user-guide/UM10204.pdf
 
-[24] *Systems and software engineering — Life cycle processes — Requirements engineering*, ISO/IEC/IEEE 29148:2018, 2018.
+[24] *Audio/video, information and communication technology equipment — Part 1: Safety requirements*, IEC 62368-1:2023, International Electrotechnical Commission, 2023.
 
-[25] Object Management Group, *OMG Unified Modeling Language (OMG UML)*, versión 2.5.1, dic. 2017. [En línea]. Disponible: https://www.omg.org/spec/UML/2.5.1
+[25] *Systems and software engineering — Life cycle processes — Requirements engineering*, ISO/IEC/IEEE 29148:2018, 2018.
+
+[26] Object Management Group, *OMG Unified Modeling Language (OMG UML)*, versión 2.5.1, dic. 2017. [En línea]. Disponible: https://www.omg.org/spec/UML/2.5.1
