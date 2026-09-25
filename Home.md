@@ -81,10 +81,10 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [2.1. Requerimientos del Sistema](2.1.-Requerimientos-del-Sistema) | ✅ | Evidencia de verificación de cada requisito, tras las pruebas |
 | [2.2. Restricciones de Diseño](2.2.-Restricciones-de-Diseño) | 🟡 | Umbrales de campo, dimensiones del montaje y cotización |
 | [2.3. Criterios de Diseño](2.3.-Criterios-de-Diseño) | ✅ | Evidencia de verificación, tras las pruebas |
-| [2.4. Arquitectura General](2.4.-Arquitectura-General) | 🔴 | Reescritura desde el código |
-| [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular) | 🔴 | Reescritura desde el código |
-| [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición) | 🔴 | Reescritura desde el código |
-| [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🔴 | Reescritura desde la especificación y el código |
+| [2.4. Arquitectura General](2.4.-Arquitectura-General) | 🟡 | Circuito de manejo del buzzer (2.7) |
+| [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular) | ✅ | Estado de los pasos 4 a 6 del firmware, a medida que se implementan |
+| [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición) | ✅ | Verificación en hardware y en Wokwi, tras las pruebas |
+| [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🟡 | Geometría y umbrales de campo; clasificación en desarrollo en el firmware |
 | [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🔴 | Reescritura desde la especificación |
 | [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | ⬜ | Contenido del tablero |
 | [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | ⬜ | Tareas, colas y sincronización |
