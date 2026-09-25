@@ -2,13 +2,22 @@
 
 [![MCU](https://img.shields.io/badge/MCU-ESP32--DevKitC%20V4-blue.svg)](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html)
 [![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS-green.svg)](https://www.freertos.org/)
-[![Estado](https://img.shields.io/badge/estado-en%20desarrollo-orange.svg)](#estado-del-proyecto)
+[![Estado](https://img.shields.io/badge/estado-en%20desarrollo-orange.svg)](#estado-del-challenge-2)
 
 Wiki del **Equipo 7** para el **Challenge #2** del curso Internet de las Cosas (2026-2), Universidad de La Sabana. Documenta el diseño, la implementación y la validación de un prototipo IoT de bajo costo que monitorea el nivel de agua y variables meteorológicas en un punto de almacenamiento de Sabana Centro (Cundinamarca) y alerta a la comunidad y a las autoridades locales ante condiciones de desabastecimiento.
 
+## Entregables
+
+> | Entregable | Estado | Fecha | Enlace |
+> | :--- | :--- | :--- | :--- |
+> | **Actividad de refuerzo 2.3 — Conectividad IoT** | En revisión | 25/09/2026 | [Página de la actividad](https://github.com/Majo7-613/IoT-Refuerzo2.3-Conectividad-UniSabana/wiki) · Video: Pendiente: enlace del video |
+> | **Challenge #2 — Monitoreo hídrico con ESP32** | En desarrollo | 06/10/2026 (no tangibles) · 08/10/2026 (prototipo físico) | [Estado del Challenge #2](#estado-del-challenge-2) |
+>
+> La Actividad de refuerzo 2.3 usa MQTT para diseñar una red regional de nodos; el prototipo del Challenge #2 no usa MQTT.
+
 ## Resumen general
 
-Esta sección describe el diseño. El estado real de cada parte está en [Estado del proyecto](#estado-del-proyecto).
+Esta sección describe el diseño. El estado real de cada parte está en [Estado del Challenge #2](#estado-del-challenge-2).
 
 El prototipo se construye sobre un **ESP32-DevKitC V4 (ESP32-WROOM-32E)** y mide:
 
@@ -35,18 +44,114 @@ La confirmación del inicio anticipado del fenómeno de El Niño en 2026 agravó
 
 Las redes institucionales no tienen la densidad necesaria para vigilar cada tanque o reservorio comunitario. Este prototipo busca complementarlas, no reemplazarlas: cruza, en el propio punto de almacenamiento, el nivel del agua con las condiciones atmosféricas y pone esa información a disposición del operador en sitio y en la WLAN local. El detalle está en el [capítulo 1](1.1.-Problemática-en-Sabana-Centro).
 
-## Estado del proyecto
+## Abstract (English)
+
+This wiki documents the prototype developed by Team 7 for Challenge #2 of the Internet of Things course at Universidad de La Sabana. The node, based on an ESP32, is designed to monitor water level, air temperature, relative humidity, atmospheric pressure and UV radiation at a water storage point in Sabana Centro (Cundinamarca, Colombia), and to compute the vapour pressure deficit as a real-time indicator of evaporative demand and a daily Hargreaves-Samani estimate of reference potential evaporation. A fusion logic is intended to classify the risk into four alert states. Alerts are planned on site, through an LCD and a buzzer that do not depend on the network, and on an access-restricted dashboard served by the ESP32 over the local WLAN, without MQTT. Implementation status and test results are reported in this wiki as they become available.
+
+---
+
+## Estado del Challenge #2
+
+Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redactada para el Challenge #2; solo quedan resultados o evidencias que dependen de las pruebas · 🟡 En progreso: redactada para el Challenge #2, con datos de diseño aún pendientes · ⬜ Esqueleto: estructura creada, contenido por redactar · 🔴 Por reescribir: conserva el texto del Challenge #1 y no describe el prototipo actual.
+
+### Componentes
 
 | Componente | Estado |
 | :--- | :--- |
-| Wiki del Challenge #2 | En progreso |
-| Preparación de la Wiki (etiqueta `ch1-final` y carpeta `images/`) | Hecho |
-| Repositorio de código | Pendiente: repositorio principal por crear |
-| Firmware (ESP32 + FreeRTOS) | Pendiente: en desarrollo |
-| Simulación en Wokwi (ESP32) | Pendiente: enlace al proyecto público |
-| Prototipo integrado en carcasa | Pendiente: montaje en curso |
-| Banco de pruebas | Pendiente: ejecución programada para el 27/09/2026 |
-| Video demostrativo | Pendiente: enlace |
+| Wiki del Challenge #2 | En progreso (detalle por página abajo) |
+| Repositorio de código | [IoT-Challenge2-UniSabana](https://github.com/Majo7-613/IoT-Challenge2-UniSabana): estructura creada |
+| Firmware (ESP32 + FreeRTOS) | En desarrollo: pasos 1 a 3 de 6 implementados y compilados (tareas FreeRTOS, adquisición de sensores, nivel, tendencia, VPD y ET0). Pendiente: fusión, pantalla y alarma, tablero web y pruebas en hardware |
+| Simulación en Wokwi (ESP32) | En desarrollo: proyecto creado en el repositorio, aún sin ejecutar. Pendiente: enlace público |
+| Prototipo integrado en carcasa | Pendiente: montaje (hasta el 08/10/2026) |
+| Banco de pruebas | Pendiente: ejecución con el prototipo físico |
+| Video del Challenge #2 | Pendiente: enlace |
+
+### 1. Contextualización y Motivación
+
+| Página | Estado | Qué falta |
+| :--- | :--- | :--- |
+| [1.1. Problemática en Sabana Centro](1.1.-Problemática-en-Sabana-Centro) | ✅ | — |
+| [1.2. Justificación de la Solución IoT](1.2.-Justificación-de-la-Solución-IoT) | ✅ | — |
+| [1.3. Pregunta Guía y Objetivos](1.3.-Pregunta-Guía-y-Objetivos) | ✅ | Resultado de cada meta, tras las pruebas |
+
+### 2. Diseño de la Solución
+
+| Página | Estado | Qué falta |
+| :--- | :--- | :--- |
+| [2.1. Requerimientos del Sistema](2.1.-Requerimientos-del-Sistema) | ✅ | Evidencia de verificación de cada requisito, tras las pruebas |
+| [2.2. Restricciones de Diseño](2.2.-Restricciones-de-Diseño) | 🟡 | Umbrales de campo, dimensiones del montaje y cotización |
+| [2.3. Criterios de Diseño](2.3.-Criterios-de-Diseño) | ✅ | Evidencia de verificación, tras las pruebas |
+| [2.4. Arquitectura General](2.4.-Arquitectura-General) | 🔴 | Reescritura desde el código |
+| [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular) | 🔴 | Reescritura desde el código |
+| [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición) | 🔴 | Reescritura desde el código |
+| [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🔴 | Reescritura desde la especificación y el código |
+| [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🔴 | Reescritura desde la especificación |
+| [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | ⬜ | Contenido del tablero |
+| [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | ⬜ | Tareas, colas y sincronización |
+| [2.6. Diagramas UML](2.6.-Diagramas-UML) | 🔴 | Diagramas UML en Mermaid |
+| [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware) | ⬜ | Esquemático y fotos del montaje |
+| [2.8. Estándares de Ingeniería](2.8.-Estándares-de-Ingeniería) | ✅ | Evidencia de verificación, tras las pruebas |
+| [2.9. Viabilidad de la Propuesta](2.9.-Viabilidad-de-la-Propuesta) | 🔴 | Lista de materiales y costos |
+| [2.10. Modelo de Negocio](2.10.-Modelo-de-Negocio) | 🔴 | Reescritura para el Challenge #2 |
+| [2.11. Producto Terminado e Instalación](2.11.-Producto-Terminado-e-Instalación) | ⬜ | Producto terminado, tras el montaje |
+
+### 3. Implementación y Prototipado
+
+| Página | Estado | Qué falta |
+| :--- | :--- | :--- |
+| [3.1. Plataforma y Entorno de Desarrollo](3.1.-Plataforma-y-Entorno-de-Desarrollo) | 🔴 | Reescritura para ESP32 y PlatformIO |
+| [3.2. Implementación del Hardware](3.2.-Implementación-del-Hardware) | ⬜ | Montaje, mediciones y fotos |
+| [3.3. Implementación del Software](3.3.-Implementación-del-Software) | ⬜ | Descripción del firmware |
+| [3.4. Integración Hardware–Software](3.4.-Integración-Hardware-Software) | 🔴 | Reescritura tras la integración |
+| [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) | ⬜ | Ejecución de la simulación y enlace público |
+
+### 4. Banco de Pruebas y Validación Experimental
+
+| Página | Estado | Qué falta |
+| :--- | :--- | :--- |
+| [4.1. Protocolo de Pruebas](4.1.-Protocolo-de-Pruebas) | ⬜ | Protocolo completo |
+| [4.2. Calibración de Sensores](4.2.-Calibración-de-Sensores) | ⬜ | Matriz de pruebas y resultados |
+| [4.3. Emulación Acelerada de Condiciones](4.3.-Emulación-Acelerada-de-Condiciones) | ⬜ | Matriz de pruebas y resultados |
+| [4.4. Validación de la Fusión y los Umbrales](4.4.-Validación-de-la-Fusión-y-Umbrales) | 🟡 | Parámetros de demostración definidos; falta la matriz de pruebas y los resultados |
+| [4.5. Pruebas de Notificación: Alarma y Tablero](4.5.-Pruebas-de-Notificación-Alarma-y-Tablero) | ⬜ | Matriz de pruebas y resultados |
+| [4.6. Robustez y Control de Acceso](4.6.-Robustez-y-Control-de-Acceso) | ⬜ | Matriz de pruebas y resultados |
+| [4.7. Repetibilidad, Precisión y Consumo](4.7.-Repetibilidad-Precisión-y-Consumo) | ⬜ | Matriz de pruebas y resultados |
+| [4.8. Análisis de Resultados](4.8.-Análisis-de-Resultados) | ⬜ | Análisis, tras las pruebas |
+| [4.9. Autoevaluación del Protocolo de Pruebas](4.9.-Autoevaluación-del-Protocolo) | ⬜ | Autoevaluación, tras las pruebas |
+
+### 5. Innovación, Conclusiones y Trabajo Futuro
+
+| Página | Estado | Qué falta |
+| :--- | :--- | :--- |
+| [5.1. Innovación de la Solución](5.1.-Innovación-de-la-Solución) | 🔴 | Reescritura para el Challenge #2 |
+| [5.2. Conclusiones](5.2.-Conclusiones) | 🔴 | Conclusiones de diseño; las de resultados, tras las pruebas |
+| [5.3. Retos Presentados](5.3.-Retos-Presentados) | 🔴 | Reescritura para el Challenge #2 |
+| [5.4. Limitaciones](5.4.-Limitaciones) | 🟡 | Decisión sobre la adaptación eléctrica del sensor de nivel |
+| [5.5. Trabajo Futuro](5.5.-Trabajo-Futuro) | 🔴 | Reescritura para el Challenge #2 |
+
+### 6. Gestión del Proyecto y Trabajo en Equipo
+
+| Página | Estado | Qué falta |
+| :--- | :--- | :--- |
+| [6.1. Roles y Responsabilidades](6.1.-Roles-y-Responsabilidades) | 🔴 | Roles reales del Challenge #2 |
+| [6.2. Contribuciones Individuales](6.2.-Contribuciones-Individuales) | 🔴 | Contribuciones del Challenge #2 |
+| [6.3. Actas de Reunión y Coevaluación](6.3.-Actas-y-Coevaluación) | ⬜ | Actas y coevaluación |
+
+### 7. Declaración de Uso de Inteligencia Artificial
+
+| Página | Estado | Qué falta |
+| :--- | :--- | :--- |
+| [7.1. Herramientas de IA Consultadas](7.1.-Herramientas-de-IA-Consultadas) | 🔴 | Reescritura para el Challenge #2 |
+| [7.2. Prompts e Instrucciones](7.2.-Prompts-e-Instrucciones) | 🔴 | Reescritura para el Challenge #2 |
+| [7.3. Validación de las Respuestas](7.3.-Validación-de-las-Respuestas) | 🔴 | Reescritura para el Challenge #2 |
+
+### 8. Mejoras, 9. Anexos y Referencias
+
+| Página | Estado | Qué falta |
+| :--- | :--- | :--- |
+| [8. Mejoras respecto al Challenge #1](8.-Mejoras-respecto-al-Challenge-1) | ⬜ | Tabla de hallazgos H1–H11 con enlaces a la evidencia |
+| [9. Anexos: código, esquemáticos y datos](9.-Anexos) | ⬜ | Enlaces a código, esquemáticos y datos |
+| [Referencias Bibliográficas](Referencias-Bibliográficas) | ✅ | Se amplía con cada página nueva |
 
 ## Estructura de la documentación
 
@@ -61,95 +166,10 @@ La Wiki sigue el orden de los entregables del enunciado. El video (ítem 8) y la
 | 5. Conclusiones, retos, trabajo futuro y referencias | Capítulo 5 y Referencias |
 | 6. Mejoras respecto al Challenge #1 | Capítulo 8 |
 | 7. Anexos | Capítulo 9 |
-| 8. Video | Enlace en [Estado del proyecto](#estado-del-proyecto) |
+| 8. Video | Enlace en [Entregables](#entregables) |
 | 9. Roles, actividades y contribuciones | Capítulo 6 |
-| 10. Simulación en Wokwi | Enlace en [Estado del proyecto](#estado-del-proyecto) y sección 3.5 |
+| 10. Simulación en Wokwi | Enlace en [Entregables](#entregables) y sección 3.5 |
 | 11. Declaración de uso de IA | Capítulo 7 |
-
-## Índice general
-
-### 1. Contextualización y Motivación
-
-- [1.1. Problemática en Sabana Centro](1.1.-Problemática-en-Sabana-Centro)
-- [1.2. Justificación de la Solución IoT](1.2.-Justificación-de-la-Solución-IoT)
-- [1.3. Pregunta Guía y Objetivos](1.3.-Pregunta-Guía-y-Objetivos)
-
-### 2. Diseño de la Solución
-
-- [2.1. Requerimientos del Sistema](2.1.-Requerimientos-del-Sistema)
-- [2.2. Restricciones de Diseño](2.2.-Restricciones-de-Diseño)
-- [2.3. Criterios de Diseño](2.3.-Criterios-de-Diseño)
-- [2.4. Arquitectura General](2.4.-Arquitectura-General)
-- [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular)
-  - [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición)
-  - [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión)
-  - [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ)
-  - [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web)
-  - [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real)
-- [2.6. Diagramas UML](2.6.-Diagramas-UML)
-- [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware)
-- [2.8. Estándares de Ingeniería](2.8.-Estándares-de-Ingeniería)
-- [2.9. Viabilidad de la Propuesta](2.9.-Viabilidad-de-la-Propuesta)
-- [2.10. Modelo de Negocio](2.10.-Modelo-de-Negocio)
-- [2.11. Producto Terminado e Instalación](2.11.-Producto-Terminado-e-Instalación)
-
-### 3. Implementación y Prototipado
-
-- [3.1. Plataforma y Entorno de Desarrollo](3.1.-Plataforma-y-Entorno-de-Desarrollo)
-- [3.2. Implementación del Hardware](3.2.-Implementación-del-Hardware)
-- [3.3. Implementación del Software](3.3.-Implementación-del-Software)
-- [3.4. Integración Hardware–Software](3.4.-Integración-Hardware-Software)
-- [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi)
-
-### 4. Banco de Pruebas y Validación Experimental
-
-- [4.1. Protocolo de Pruebas](4.1.-Protocolo-de-Pruebas)
-- [4.2. Calibración de Sensores](4.2.-Calibración-de-Sensores)
-- [4.3. Emulación Acelerada de Condiciones](4.3.-Emulación-Acelerada-de-Condiciones)
-- [4.4. Validación de la Fusión y los Umbrales](4.4.-Validación-de-la-Fusión-y-Umbrales)
-- [4.5. Pruebas de Notificación: Alarma y Tablero](4.5.-Pruebas-de-Notificación-Alarma-y-Tablero)
-- [4.6. Robustez y Control de Acceso](4.6.-Robustez-y-Control-de-Acceso)
-- [4.7. Repetibilidad, Precisión y Consumo](4.7.-Repetibilidad-Precisión-y-Consumo)
-- [4.8. Análisis de Resultados](4.8.-Análisis-de-Resultados)
-- [4.9. Autoevaluación del Protocolo de Pruebas](4.9.-Autoevaluación-del-Protocolo)
-
-### 5. Innovación, Conclusiones y Trabajo Futuro
-
-- [5.1. Innovación de la Solución](5.1.-Innovación-de-la-Solución)
-- [5.2. Conclusiones](5.2.-Conclusiones)
-- [5.3. Retos Presentados](5.3.-Retos-Presentados)
-- [5.4. Limitaciones](5.4.-Limitaciones)
-- [5.5. Trabajo Futuro](5.5.-Trabajo-Futuro)
-
-### 6. Gestión del Proyecto y Trabajo en Equipo
-
-- [6.1. Roles y Responsabilidades](6.1.-Roles-y-Responsabilidades)
-- [6.2. Contribuciones Individuales](6.2.-Contribuciones-Individuales)
-- [6.3. Actas de Reunión y Coevaluación](6.3.-Actas-y-Coevaluación)
-
-### 7. Declaración de Uso de Inteligencia Artificial
-
-- [7.1. Herramientas de IA Consultadas](7.1.-Herramientas-de-IA-Consultadas)
-- [7.2. Prompts e Instrucciones](7.2.-Prompts-e-Instrucciones)
-- [7.3. Validación de las Respuestas](7.3.-Validación-de-las-Respuestas)
-
-### 8. Mejoras respecto al Challenge #1
-
-- [8. Mejoras respecto al Challenge #1](8.-Mejoras-respecto-al-Challenge-1)
-
-### 9. Anexos
-
-- [9. Anexos: código, esquemáticos y datos](9.-Anexos)
-
-### Referencias
-
-- [Referencias Bibliográficas](Referencias-Bibliográficas)
-
----
-
-## Abstract (English)
-
-This wiki documents the prototype developed by Team 7 for Challenge #2 of the Internet of Things course at Universidad de La Sabana. The node, based on an ESP32, is designed to monitor water level, air temperature, relative humidity, atmospheric pressure and UV radiation at a water storage point in Sabana Centro (Cundinamarca, Colombia), and to compute the vapour pressure deficit as a real-time indicator of evaporative demand and a daily Hargreaves-Samani estimate of reference potential evaporation. A fusion logic is intended to classify the risk into four alert states. Alerts are planned on site, through an LCD and a buzzer that do not depend on the network, and on an access-restricted dashboard served by the ESP32 over the local WLAN, without MQTT. Implementation status and test results are reported in this wiki as they become available.
 
 ---
 

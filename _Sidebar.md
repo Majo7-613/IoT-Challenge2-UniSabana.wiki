@@ -1,5 +1,9 @@
 **[Inicio](Home)**
 
+**Entregables**
+- [Refuerzo 2.3 — Conectividad IoT](https://github.com/Majo7-613/IoT-Refuerzo2.3-Conectividad-UniSabana/wiki)
+- [Estado del Challenge #2](Home#estado-del-challenge-2)
+
 **1. Contexto**
 - [1.1 Problemática](1.1.-Problemática-en-Sabana-Centro)
 - [1.2 Justificación](1.2.-Justificación-de-la-Solución-IoT)
