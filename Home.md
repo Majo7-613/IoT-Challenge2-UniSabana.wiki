@@ -84,11 +84,11 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [2.4. Arquitectura General](2.4.-Arquitectura-General) | 🟡 | Circuito de manejo del buzzer (2.7) |
 | [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular) | ✅ | Estado de los pasos 4 a 6 del firmware, a medida que se implementan |
 | [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición) | ✅ | Verificación en hardware y en Wokwi, tras las pruebas |
-| [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🟡 | Geometría y umbrales de campo; clasificación en desarrollo en el firmware |
-| [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🟡 | LCD y buzzer en desarrollo (paso 4); distribución de la LCD y rearme por confirmar |
+| [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🟡 | Geometría y umbrales de campo; verificación en el banco de pruebas |
+| [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🟡 | Verificación en Wokwi y en hardware |
 | [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | ⬜ | Contenido del tablero |
-| [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | 🟡 | Tiempos medidos; trabajo de tHMI, tHistorico y tRed; watchdog |
-| [2.6. Diagramas UML](2.6.-Diagramas-UML) | 🟡 | Fusión, LCD, buzzer, web e histórico en desarrollo |
+| [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | 🟡 | Tiempos medidos; tHistorico y tRed; watchdog |
+| [2.6. Diagramas UML](2.6.-Diagramas-UML) | 🟡 | Web e histórico (pasos 5 y 6) |
 | [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware) | ⬜ | Esquemático y fotos del montaje |
 | [2.8. Estándares de Ingeniería](2.8.-Estándares-de-Ingeniería) | ✅ | Evidencia de verificación, tras las pruebas |
 | [2.9. Viabilidad de la Propuesta](2.9.-Viabilidad-de-la-Propuesta) | 🔴 | Lista de materiales y costos |
@@ -101,7 +101,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | :--- | :--- | :--- |
 | [3.1. Plataforma y Entorno de Desarrollo](3.1.-Plataforma-y-Entorno-de-Desarrollo) | 🟡 | Entorno de Pablo y Simón; librerías de la LCD y de JSON |
 | [3.2. Implementación del Hardware](3.2.-Implementación-del-Hardware) | ⬜ | Montaje, mediciones y fotos |
-| [3.3. Implementación del Software](3.3.-Implementación-del-Software) | 🟡 | Pasos 4 a 6 del firmware; prueba unitaria del paso 3 |
+| [3.3. Implementación del Software](3.3.-Implementación-del-Software) | 🟡 | Pasos 5 y 6 del firmware; prueba unitaria del paso 3 |
 | [3.4. Integración Hardware–Software](3.4.-Integración-Hardware-Software) | 🔴 | Reescritura tras la integración |
 | [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) | ⬜ | Ejecución de la simulación y enlace público |
 
