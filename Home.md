@@ -87,12 +87,12 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🟡 | Geometría y umbrales de campo; clasificación en desarrollo en el firmware |
 | [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🔴 | Reescritura desde la especificación |
 | [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | ⬜ | Contenido del tablero |
-| [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | ⬜ | Tareas, colas y sincronización |
+| [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | 🟡 | Tiempos medidos; trabajo de tHMI, tHistorico y tRed; watchdog |
 | [2.6. Diagramas UML](2.6.-Diagramas-UML) | 🔴 | Diagramas UML en Mermaid |
 | [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware) | ⬜ | Esquemático y fotos del montaje |
 | [2.8. Estándares de Ingeniería](2.8.-Estándares-de-Ingeniería) | ✅ | Evidencia de verificación, tras las pruebas |
 | [2.9. Viabilidad de la Propuesta](2.9.-Viabilidad-de-la-Propuesta) | 🔴 | Lista de materiales y costos |
-| [2.10. Modelo de Negocio](2.10.-Modelo-de-Negocio) | 🟡 | Fuentes de ingresos, costo por nodo y validación con clientes |
+| [2.10. Modelo de Negocio](2.10.-Modelo-de-Negocio) | 🟡 | Costo por nodo y validación con clientes |
 | [2.11. Producto Terminado e Instalación](2.11.-Producto-Terminado-e-Instalación) | ⬜ | Producto terminado, tras el montaje |
 
 ### 3. Implementación y Prototipado
@@ -101,7 +101,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | :--- | :--- | :--- |
 | [3.1. Plataforma y Entorno de Desarrollo](3.1.-Plataforma-y-Entorno-de-Desarrollo) | 🟡 | Entorno de Pablo y Simón; librerías de la LCD y de JSON |
 | [3.2. Implementación del Hardware](3.2.-Implementación-del-Hardware) | ⬜ | Montaje, mediciones y fotos |
-| [3.3. Implementación del Software](3.3.-Implementación-del-Software) | ⬜ | Descripción del firmware |
+| [3.3. Implementación del Software](3.3.-Implementación-del-Software) | 🟡 | Pasos 4 a 6 del firmware; prueba unitaria del paso 3 |
 | [3.4. Integración Hardware–Software](3.4.-Integración-Hardware-Software) | 🔴 | Reescritura tras la integración |
 | [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) | ⬜ | Ejecución de la simulación y enlace público |
 
@@ -127,14 +127,14 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [5.2. Conclusiones](5.2.-Conclusiones) | 🔴 | Conclusiones de diseño; las de resultados, tras las pruebas |
 | [5.3. Retos Presentados](5.3.-Retos-Presentados) | 🟡 | Retos de hardware (Simón) y de firmware (Pablo) |
 | [5.4. Limitaciones](5.4.-Limitaciones) | 🟡 | Decisión sobre la adaptación eléctrica del sensor de nivel |
-| [5.5. Trabajo Futuro](5.5.-Trabajo-Futuro) | 🟡 | Prioridades del equipo |
+| [5.5. Trabajo Futuro](5.5.-Trabajo-Futuro) | ✅ | — |
 
 ### 6. Gestión del Proyecto y Trabajo en Equipo
 
 | Página | Estado | Qué falta |
 | :--- | :--- | :--- |
 | [6.1. Roles y Responsabilidades](6.1.-Roles-y-Responsabilidades) | 🟡 | Commits de Pablo y Simón desde sus cuentas |
-| [6.2. Contribuciones Individuales](6.2.-Contribuciones-Individuales) | 🟡 | Aportes de Pablo y Simón con evidencia; usuarios de GitHub |
+| [6.2. Contribuciones Individuales](6.2.-Contribuciones-Individuales) | 🟡 | Demás aportes de Pablo y Simón con evidencia; commits propios |
 | [6.3. Actas de Reunión y Coevaluación](6.3.-Actas-y-Coevaluación) | ⬜ | Actas y coevaluación |
 
 ### 7. Declaración de Uso de Inteligencia Artificial
