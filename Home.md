@@ -85,10 +85,10 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular) | ✅ | Estado de los pasos 4 a 6 del firmware, a medida que se implementan |
 | [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición) | ✅ | Verificación en hardware y en Wokwi, tras las pruebas |
 | [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🟡 | Geometría y umbrales de campo; clasificación en desarrollo en el firmware |
-| [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🔴 | Reescritura desde la especificación |
+| [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🟡 | LCD y buzzer en desarrollo (paso 4); distribución de la LCD y rearme por confirmar |
 | [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | ⬜ | Contenido del tablero |
 | [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | 🟡 | Tiempos medidos; trabajo de tHMI, tHistorico y tRed; watchdog |
-| [2.6. Diagramas UML](2.6.-Diagramas-UML) | 🔴 | Diagramas UML en Mermaid |
+| [2.6. Diagramas UML](2.6.-Diagramas-UML) | 🟡 | Fusión, LCD, buzzer, web e histórico en desarrollo |
 | [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware) | ⬜ | Esquemático y fotos del montaje |
 | [2.8. Estándares de Ingeniería](2.8.-Estándares-de-Ingeniería) | ✅ | Evidencia de verificación, tras las pruebas |
 | [2.9. Viabilidad de la Propuesta](2.9.-Viabilidad-de-la-Propuesta) | 🔴 | Lista de materiales y costos |
@@ -124,7 +124,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | Página | Estado | Qué falta |
 | :--- | :--- | :--- |
 | [5.1. Innovación de la Solución](5.1.-Innovación-de-la-Solución) | ✅ | Verificación de cada aporte, tras las pruebas |
-| [5.2. Conclusiones](5.2.-Conclusiones) | 🔴 | Conclusiones de diseño; las de resultados, tras las pruebas |
+| [5.2. Conclusiones](5.2.-Conclusiones) | ✅ | Conclusiones de resultados, tras las pruebas |
 | [5.3. Retos Presentados](5.3.-Retos-Presentados) | 🟡 | Retos de hardware (Simón) y de firmware (Pablo) |
 | [5.4. Limitaciones](5.4.-Limitaciones) | 🟡 | Decisión sobre la adaptación eléctrica del sensor de nivel |
 | [5.5. Trabajo Futuro](5.5.-Trabajo-Futuro) | ✅ | — |
