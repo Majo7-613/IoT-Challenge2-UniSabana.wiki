@@ -60,7 +60,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | :--- | :--- |
 | Wiki del Challenge #2 | En progreso (detalle por página abajo) |
 | Repositorio de código | [IoT-Challenge2-UniSabana](https://github.com/Majo7-613/IoT-Challenge2-UniSabana): estructura creada |
-| Firmware (ESP32 + FreeRTOS) | En desarrollo: pasos 1 a 3 de 6 implementados y compilados (tareas FreeRTOS, adquisición de sensores, nivel, tendencia, VPD y ET0). Pendiente: fusión, pantalla y alarma, tablero web y pruebas en hardware |
+| Firmware (ESP32 + FreeRTOS) | En desarrollo: pasos 1 a 5 de 6 implementados y compilados (tareas FreeRTOS, sensores, nivel, tendencia, VPD, ET0, fusión, LCD, buzzer, Wi-Fi, servidor web e histórico). Pendiente: frontend del tablero, paso 6 (robustez), ejecución en Wokwi y pruebas en hardware |
 | Simulación en Wokwi (ESP32) | En desarrollo: proyecto creado en el repositorio, aún sin ejecutar. Pendiente: enlace público |
 | Prototipo integrado en carcasa | Pendiente: montaje (hasta el 08/10/2026) |
 | Banco de pruebas | Pendiente: ejecución con el prototipo físico |
@@ -86,9 +86,9 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición) | ✅ | Verificación en hardware y en Wokwi, tras las pruebas |
 | [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🟡 | Geometría y umbrales de campo; verificación en el banco de pruebas |
 | [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🟡 | Verificación en Wokwi y en hardware |
-| [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | ⬜ | Contenido del tablero |
-| [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | 🟡 | Tiempos medidos; tHistorico y tRed; watchdog |
-| [2.6. Diagramas UML](2.6.-Diagramas-UML) | 🟡 | Web e histórico (pasos 5 y 6) |
+| [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | 🟡 | Frontend y capturas del tablero; verificación del control de acceso |
+| [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | 🟡 | Tiempos medidos; watchdog |
+| [2.6. Diagramas UML](2.6.-Diagramas-UML) | 🟡 | Robustez (paso 6) |
 | [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware) | ⬜ | Esquemático y fotos del montaje |
 | [2.8. Estándares de Ingeniería](2.8.-Estándares-de-Ingeniería) | ✅ | Evidencia de verificación, tras las pruebas |
 | [2.9. Viabilidad de la Propuesta](2.9.-Viabilidad-de-la-Propuesta) | 🔴 | Lista de materiales y costos |
@@ -101,7 +101,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | :--- | :--- | :--- |
 | [3.1. Plataforma y Entorno de Desarrollo](3.1.-Plataforma-y-Entorno-de-Desarrollo) | 🟡 | Entorno de Pablo y Simón; librerías de la LCD y de JSON |
 | [3.2. Implementación del Hardware](3.2.-Implementación-del-Hardware) | ⬜ | Montaje, mediciones y fotos |
-| [3.3. Implementación del Software](3.3.-Implementación-del-Software) | 🟡 | Pasos 5 y 6 del firmware; prueba unitaria del paso 3 |
+| [3.3. Implementación del Software](3.3.-Implementación-del-Software) | 🟡 | Paso 6 y frontend del tablero; prueba unitaria del paso 3 |
 | [3.4. Integración Hardware–Software](3.4.-Integración-Hardware-Software) | 🔴 | Reescritura tras la integración |
 | [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) | ⬜ | Ejecución de la simulación y enlace público |
 
