@@ -10,7 +10,7 @@ Wiki del **Equipo 7** para el **Challenge #2** del curso Internet de las Cosas (
 
 > | Entregable | Estado | Fecha | Enlace |
 > | :--- | :--- | :--- | :--- |
-> | **Actividad de refuerzo 2.3 — Conectividad IoT** | En revisión | 25/09/2026 | [Página de la actividad](https://github.com/Majo7-613/IoT-Refuerzo2.3-Conectividad-UniSabana/wiki) · Video: Pendiente: enlace del video |
+> | **Actividad de refuerzo 2.3 — Conectividad IoT** | Entregado | 25/09/2026 | [Página de la actividad](https://github.com/Majo7-613/IoT-Refuerzo2.3-Conectividad-UniSabana/wiki) · Video: Pendiente: enlace del video |
 > | **Challenge #2 — Monitoreo hídrico con ESP32** | En desarrollo | 06/10/2026 (no tangibles) · 08/10/2026 (prototipo físico) | [Estado del Challenge #2](#estado-del-challenge-2) |
 >
 > La Actividad de refuerzo 2.3 usa MQTT para diseñar una red regional de nodos; el prototipo del Challenge #2 no usa MQTT.
