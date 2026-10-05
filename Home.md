@@ -6,15 +6,6 @@
 
 Wiki del **Equipo 7** para el **Challenge #2** del curso Internet de las Cosas (2026-2), Universidad de La Sabana. Documenta el diseño, la implementación y la validación de un prototipo IoT de bajo costo que monitorea el nivel de agua y variables meteorológicas en un punto de almacenamiento de Sabana Centro (Cundinamarca) y alerta a la comunidad y a las autoridades locales ante condiciones de desabastecimiento.
 
-## Entregables
-
-> | Entregable | Estado | Fecha | Enlace |
-> | :--- | :--- | :--- | :--- |
-> | **Actividad de refuerzo 2.3 — Conectividad IoT** | Entregado | 25/09/2026 | [Página de la actividad](https://github.com/Majo7-613/IoT-Refuerzo2.3-Conectividad-UniSabana/wiki) · Video: Entregado en Teams (MP4) |
-> | **Challenge #2 — Monitoreo hídrico con ESP32** | En desarrollo | 06/10/2026 (no tangibles) · 08/10/2026 (prototipo físico) | [Estado del Challenge #2](#estado-del-challenge-2) |
->
-> La Actividad de refuerzo 2.3 usa MQTT para diseñar una red regional de nodos; el prototipo del Challenge #2 no usa MQTT.
-
 ## Resumen general
 
 Esta sección describe el diseño. El estado real de cada parte está en [Estado del Challenge #2](#estado-del-challenge-2).
