@@ -10,7 +10,7 @@ Wiki del **Equipo 7** para el **Challenge #2** del curso Internet de las Cosas (
 
 > | Entregable | Estado | Fecha | Enlace |
 > | :--- | :--- | :--- | :--- |
-> | **Actividad de refuerzo 2.3 — Conectividad IoT** | Entregado | 25/09/2026 | [Página de la actividad](https://github.com/Majo7-613/IoT-Refuerzo2.3-Conectividad-UniSabana/wiki) · Video: Pendiente: enlace del video |
+> | **Actividad de refuerzo 2.3 — Conectividad IoT** | Entregado | 25/09/2026 | [Página de la actividad](https://github.com/Majo7-613/IoT-Refuerzo2.3-Conectividad-UniSabana/wiki) · Video: Entregado en Teams (MP4) |
 > | **Challenge #2 — Monitoreo hídrico con ESP32** | En desarrollo | 06/10/2026 (no tangibles) · 08/10/2026 (prototipo físico) | [Estado del Challenge #2](#estado-del-challenge-2) |
 >
 > La Actividad de refuerzo 2.3 usa MQTT para diseñar una red regional de nodos; el prototipo del Challenge #2 no usa MQTT.
@@ -34,7 +34,7 @@ A partir de estas variables el sistema calcula dos magnitudes relacionadas con l
 Una lógica de fusión clasifica el riesgo en cuatro estados de alerta (NORMAL, ADVERTENCIA, ALERTA y CRÍTICO) y notifica por dos vías:
 
 * **In situ:** pantalla LCD 20×4 y alarma sonora (buzzer). Las alertas in situ funcionan sin depender de la red.
-* **Tablero de control local:** servidor web embebido en el ESP32, conectado a la WLAN de la zona, con valor actual, histórico reciente y desactivación remota de la alarma física, y con acceso restringido a dispositivos autorizados. El control de acceso está diseñado con autenticación Digest, token por dispositivo y verificación de subred, y está pendiente de verificación. El prototipo no usa MQTT.
+* **Tablero de control local:** servidor web embebido en el ESP32, conectado a la WLAN de la zona, con valor actual, histórico reciente y desactivación remota de la alarma física, y con acceso restringido a dispositivos autorizados. El control de acceso combina autenticación Digest, token por dispositivo y verificación de subred; está implementado y pendiente de verificación. El prototipo no usa MQTT.
 
 La medición se ejecuta en una tarea FreeRTOS despertada por la interrupción de un temporizador, separada del hilo que atiende el servidor web.
 
@@ -59,9 +59,9 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | Componente | Estado |
 | :--- | :--- |
 | Wiki del Challenge #2 | En progreso (detalle por página abajo) |
-| Repositorio de código | [IoT-Challenge2-UniSabana](https://github.com/Majo7-613/IoT-Challenge2-UniSabana): estructura creada |
+| Repositorio de código | [IoT-Challenge2-UniSabana](https://github.com/Majo7-613/IoT-Challenge2-UniSabana): firmware de los pasos 1 a 5, frontend del tablero, prueba unitaria de la fusión, servidor simulado del tablero con sus capturas y proyecto de Wokwi |
 | Firmware (ESP32 + FreeRTOS) | En desarrollo: pasos 1 a 5 de 6 implementados y compilados (tareas FreeRTOS, sensores, nivel, tendencia, VPD, ET0, fusión, LCD, buzzer, Wi-Fi, servidor web e histórico). Pendiente: paso 6 (robustez), ejecución en Wokwi y pruebas en hardware |
-| Simulación en Wokwi (ESP32) | En desarrollo: proyecto creado en el repositorio, aún sin ejecutar. Pendiente: enlace público |
+| Simulación en Wokwi (ESP32) | En desarrollo: proyecto y escenarios automatizados en el repositorio, aún sin ejecutar. Pendiente: ejecución y enlace público |
 | Prototipo integrado en carcasa | Pendiente: montaje (hasta el 08/10/2026) |
 | Banco de pruebas | Pendiente: ejecución con el prototipo físico |
 | Video del Challenge #2 | Pendiente: enlace |
@@ -82,7 +82,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [2.2. Restricciones de Diseño](2.2.-Restricciones-de-Diseño) | 🟡 | Umbrales de campo, dimensiones del montaje y cotización |
 | [2.3. Criterios de Diseño](2.3.-Criterios-de-Diseño) | ✅ | Evidencia de verificación, tras las pruebas |
 | [2.4. Arquitectura General](2.4.-Arquitectura-General) | 🟡 | Circuito de manejo del buzzer (2.7) |
-| [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular) | ✅ | Estado de los pasos 4 a 6 del firmware, a medida que se implementan |
+| [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular) | ✅ | Estado del paso 6 del firmware, cuando se implemente |
 | [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición) | ✅ | Verificación en hardware y en Wokwi, tras las pruebas |
 | [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🟡 | Geometría y umbrales de campo; verificación en el banco de pruebas |
 | [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🟡 | Verificación en Wokwi y en hardware |
@@ -91,7 +91,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [2.6. Diagramas UML](2.6.-Diagramas-UML) | 🟡 | Robustez (paso 6) |
 | [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware) | ⬜ | Esquemático y fotos del montaje |
 | [2.8. Estándares de Ingeniería](2.8.-Estándares-de-Ingeniería) | ✅ | Evidencia de verificación, tras las pruebas |
-| [2.9. Viabilidad de la Propuesta](2.9.-Viabilidad-de-la-Propuesta) | 🔴 | Lista de materiales y costos |
+| [2.9. Viabilidad de la Propuesta](2.9.-Viabilidad-de-la-Propuesta) | 🟡 | Cotizar ESP32, resistencia de 2 kΩ, caja, piezas impresas y alimentación |
 | [2.10. Modelo de Negocio](2.10.-Modelo-de-Negocio) | 🟡 | Costo por nodo y validación con clientes |
 | [2.11. Producto Terminado e Instalación](2.11.-Producto-Terminado-e-Instalación) | ⬜ | Producto terminado, tras el montaje |
 
@@ -109,7 +109,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 
 | Página | Estado | Qué falta |
 | :--- | :--- | :--- |
-| [4.1. Protocolo de Pruebas](4.1.-Protocolo-de-Pruebas) | ⬜ | Protocolo completo |
+| [4.1. Protocolo de Pruebas](4.1.-Protocolo-de-Pruebas) | 🟡 | Instrumentos disponibles (Simón) y aprobación de los criterios propuestos |
 | [4.2. Calibración de Sensores](4.2.-Calibración-de-Sensores) | ⬜ | Matriz de pruebas y resultados |
 | [4.3. Emulación Acelerada de Condiciones](4.3.-Emulación-Acelerada-de-Condiciones) | ⬜ | Matriz de pruebas y resultados |
 | [4.4. Validación de la Fusión y los Umbrales](4.4.-Validación-de-la-Fusión-y-Umbrales) | 🟡 | Parámetros de demostración definidos; falta la matriz de pruebas y los resultados |
@@ -149,8 +149,8 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 
 | Página | Estado | Qué falta |
 | :--- | :--- | :--- |
-| [8. Mejoras respecto al Challenge #1](8.-Mejoras-respecto-al-Challenge-1) | ⬜ | Tabla de hallazgos H1–H11 con enlaces a la evidencia |
-| [9. Anexos: código, esquemáticos y datos](9.-Anexos) | ⬜ | Enlaces a código, esquemáticos y datos |
+| [8. Mejoras respecto al Challenge #1](8.-Mejoras-respecto-al-Challenge-1) | 🟡 | Evidencia de H3, H4, H7 y H11, tras las pruebas, el montaje y las actas |
+| [9. Anexos: código, esquemáticos y datos](9.-Anexos) | 🟡 | Esquemático, CAD, datos de pruebas, registros de Wokwi y video |
 | [Referencias Bibliográficas](Referencias-Bibliográficas) | ✅ | Se amplía con cada página nueva |
 
 ## Estructura de la documentación
@@ -177,8 +177,8 @@ La Wiki sigue el orden de los entregables del enunciado. El video (ítem 8) y la
 
 | Integrante | Rol principal | GitHub |
 | :--- | :--- | :--- |
-| **Simón Martínez García** | Hardware, alimentación, montaje y banco de pruebas | Pendiente |
-| **Pablo Andrés Tamayo González** | Firmware, FreeRTOS, lógica de fusión, API y autenticación del servidor web; coordina carcasa y CAD | Pendiente |
+| **Simón Martínez García** | Todo el hardware | [@simonmartinezunisabana](https://github.com/simonmartinezunisabana) |
+| **Pablo Andrés Tamayo González** | Todo el software; coordina la carcasa y el modelo 3D | [@ItsN3M3515](https://github.com/ItsN3M3515) |
 | **María José Almanza Caviedes** | Documentación y Wiki, frontend del tablero web, modelo de negocio y datos IDEAM | [@Majo7-613](https://github.com/Majo7-613) |
 
 Versión evaluada del Challenge #1: [Wiki del Challenge #1](https://github.com/Majo7-613/IoT-Challenge1-UniSabana/wiki). Las correcciones frente a esa entrega están en el [capítulo 8](8.-Mejoras-respecto-al-Challenge-1).
