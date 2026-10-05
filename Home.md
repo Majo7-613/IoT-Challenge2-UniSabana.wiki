@@ -34,7 +34,7 @@ A partir de estas variables el sistema calcula dos magnitudes relacionadas con l
 Una lógica de fusión clasifica el riesgo en cuatro estados de alerta (NORMAL, ADVERTENCIA, ALERTA y CRÍTICO) y notifica por dos vías:
 
 * **In situ:** pantalla LCD 20×4 y alarma sonora (buzzer). Las alertas in situ funcionan sin depender de la red.
-* **Tablero de control local:** servidor web embebido en el ESP32, conectado a la WLAN de la zona, con valor actual, histórico reciente y desactivación remota de la alarma física, y con acceso restringido a dispositivos autorizados. El control de acceso combina autenticación Digest, token por dispositivo y verificación de subred; está implementado y pendiente de verificación. El prototipo no usa MQTT.
+* **Tablero de control local:** servidor web embebido en el ESP32, conectado a la WLAN de la zona, con valor actual, histórico reciente y desactivación remota de la alarma física, y con acceso restringido a dispositivos autorizados. El control de acceso combina autenticación Digest, token por dispositivo y verificación de subred; está implementado y verificado en SIMULACIÓN (05/10/2026), salvo el filtro de subred; hardware: Pendiente (08/10). El prototipo no usa MQTT.
 
 La medición se ejecuta en una tarea FreeRTOS despertada por la interrupción de un temporizador, separada del hilo que atiende el servidor web.
 
