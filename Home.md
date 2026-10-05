@@ -2,13 +2,10 @@
 
 [![MCU](https://img.shields.io/badge/MCU-ESP32--DevKitC%20V4-blue.svg)](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html)
 [![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS-green.svg)](https://www.freertos.org/)
-[![Estado](https://img.shields.io/badge/estado-en%20desarrollo-orange.svg)](#estado-del-challenge-2)
 
 Wiki del **Equipo 7** para el **Challenge #2** del curso Internet de las Cosas (2026-2), Universidad de La Sabana. Documenta el diseño, la implementación y la validación de un prototipo IoT de bajo costo que monitorea el nivel de agua y variables meteorológicas en un punto de almacenamiento de Sabana Centro (Cundinamarca) y alerta a la comunidad y a las autoridades locales ante condiciones de desabastecimiento.
 
 ## Resumen general
-
-Esta sección describe el diseño. El estado real de cada parte está en [Estado del Challenge #2](#estado-del-challenge-2).
 
 El prototipo se construye sobre un **ESP32-DevKitC V4 (ESP32-WROOM-32E)** y mide:
 
@@ -41,11 +38,7 @@ This wiki documents the prototype developed by Team 7 for Challenge #2 of the In
 
 ---
 
-## Estado del Challenge #2
-
-Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redactada para el Challenge #2, con los resultados de SIMULACIÓN donde aplican · 🗓️ Programado 08/10: redactada, con el procedimiento y las tablas listas; sus resultados se registran en el banco de pruebas con el prototipo físico del 08/10/2026.
-
-### Componentes
+## Componentes
 
 | Componente | Estado |
 | :--- | :--- |
@@ -172,5 +165,3 @@ La Wiki sigue el orden de los entregables del enunciado. El video (ítem 8) y la
 | **Simón Martínez García** | Todo el hardware | [@simonmartinezunisabana](https://github.com/simonmartinezunisabana) |
 | **Pablo Andrés Tamayo González** | Todo el software; coordina la carcasa y el modelo 3D | [@ItsN3M3515](https://github.com/ItsN3M3515) |
 | **María José Almanza Caviedes** | Documentación y Wiki, frontend del tablero web, modelo de negocio y datos IDEAM | [@Majo7-613](https://github.com/Majo7-613) |
-
-Versión evaluada del Challenge #1: el código y la simulación están en [legacy-ch1/](https://github.com/Majo7-613/IoT-Challenge2-UniSabana/tree/main/legacy-ch1) del repositorio, y el texto de la Wiki evaluada se conserva en la etiqueta `ch1-final` del repositorio de la Wiki (`git clone https://github.com/Majo7-613/IoT-Challenge2-UniSabana.wiki.git` y `git checkout ch1-final`). Las correcciones frente a esa entrega están en el [capítulo 8](8.-Mejoras-respecto-al-Challenge-1).
