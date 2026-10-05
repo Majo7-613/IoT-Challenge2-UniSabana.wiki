@@ -34,14 +34,14 @@
 - [3.4 Integración](3.4.-Integración-Hardware-Software)
 - [3.5 Wokwi](3.5.-Entorno-de-Simulación-Wokwi)
 
-**4. Banco de pruebas**
+**4. Banco de pruebas en simulación**
 - [4.1 Protocolo](4.1.-Protocolo-de-Pruebas)
-- [4.2 Calibración](4.2.-Calibración-de-Sensores)
-- [4.3 Emulación acelerada](4.3.-Emulación-Acelerada-de-Condiciones)
+- [4.2 Modelos de cálculo](4.2.-Verificación-de-los-Modelos-de-Cálculo)
+- [4.3 Escenarios en Wokwi](4.3.-Escenarios-de-Simulación-en-Wokwi)
 - [4.4 Fusión y umbrales](4.4.-Validación-de-la-Fusión-y-Umbrales)
 - [4.5 Alarma y tablero](4.5.-Pruebas-de-Notificación-Alarma-y-Tablero)
 - [4.6 Robustez y acceso](4.6.-Robustez-y-Control-de-Acceso)
-- [4.7 Repetibilidad y consumo](4.7.-Repetibilidad-Precisión-y-Consumo)
+- [4.7 Repetibilidad y desempeño](4.7.-Repetibilidad-y-Desempeño)
 - [4.8 Análisis](4.8.-Análisis-de-Resultados)
 - [4.9 Autoevaluación](4.9.-Autoevaluación-del-Protocolo)
 
