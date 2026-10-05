@@ -144,6 +144,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [7.1. Herramientas de IA Consultadas](7.1.-Herramientas-de-IA-Consultadas) | ✅ | — |
 | [7.2. Prompts e Instrucciones](7.2.-Prompts-e-Instrucciones) | ✅ | — |
 | [7.3. Validación de las Respuestas](7.3.-Validación-de-las-Respuestas) | ✅ | — |
+| [7.4. Transcripción de Instrucciones](7.4.-Transcripción-de-Instrucciones) | ✅ | — |
 
 ### 8. Mejoras, 9. Anexos y Referencias
 
