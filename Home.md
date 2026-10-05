@@ -61,7 +61,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | Wiki del Challenge #2 | En progreso (detalle por página abajo) |
 | Repositorio de código | [IoT-Challenge2-UniSabana](https://github.com/Majo7-613/IoT-Challenge2-UniSabana): firmware de los pasos 1 a 5, frontend del tablero, prueba unitaria de la fusión, servidor simulado del tablero con sus capturas y proyecto de Wokwi |
 | Firmware (ESP32 + FreeRTOS) | En desarrollo: pasos 1 a 5 de 6 implementados y compilados (tareas FreeRTOS, sensores, nivel, tendencia, VPD, ET0, fusión, LCD, buzzer, Wi-Fi, servidor web e histórico). Paso 6 (watchdog y robustez): No implementado en la entrega. Pendiente: pruebas en hardware |
-| Simulación en Wokwi (ESP32) | Ejecutada en SIMULACIÓN el 05/10/2026: NORMAL, ADVERTENCIA, ALERTA (por UV y por temperatura y VPD), CRÍTICO y FALLA NIVEL observados; la falla del DHT22 con DHTesp se resolvió cambiando a la librería de Adafruit. Pendiente: enlace público y tablero en el navegador |
+| Simulación en Wokwi (ESP32) | Ejecutada en SIMULACIÓN el 05/10/2026: NORMAL, ADVERTENCIA, ALERTA (por UV y por temperatura y VPD), CRÍTICO y FALLA NIVEL observados; la falla del DHT22 con DHTesp se resolvió cambiando a la librería de Adafruit. Tablero servido por el ESP32 simulado y LCD capturados. Pendiente: enlace público |
 | Prototipo integrado en carcasa | Pendiente: montaje (hasta el 08/10/2026) |
 | Banco de pruebas | Pendiente: ejecución con el prototipo físico |
 | Video del Challenge #2 | Pendiente: enlace |
@@ -86,7 +86,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición) | ✅ | Verificación en hardware y en Wokwi, tras las pruebas |
 | [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🟡 | Geometría y umbrales de campo; verificación en el banco de pruebas |
 | [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🟡 | Verificación en Wokwi y en hardware |
-| [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | 🟡 | Capturas del tablero en el ESP32; verificación del control de acceso |
+| [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | 🟡 | Verificación en el hardware (tablero y control de acceso verificados en SIMULACIÓN) |
 | [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | 🟡 | Tiempos medidos (watchdog: no implementado en la entrega) |
 | [2.6. Diagramas UML](2.6.-Diagramas-UML) | ✅ | Verificación de lo implementado, tras las pruebas |
 | [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware) | ⬜ | Esquemático y fotos del montaje |
@@ -103,7 +103,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [3.2. Implementación del Hardware](3.2.-Implementación-del-Hardware) | ⬜ | Montaje, mediciones y fotos |
 | [3.3. Implementación del Software](3.3.-Implementación-del-Software) | 🟡 | Prueba unitaria del paso 3 (paso 6: no implementado en la entrega) |
 | [3.4. Integración Hardware–Software](3.4.-Integración-Hardware-Software) | 🔴 | Reescritura tras la integración |
-| [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) | 🟡 | Enlace público y tablero en el navegador |
+| [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) | 🟡 | Enlace público |
 
 ### 4. Banco de Pruebas y Validación Experimental
 
@@ -113,8 +113,8 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [4.2. Calibración de Sensores](4.2.-Calibración-de-Sensores) | ⬜ | Matriz de pruebas y resultados |
 | [4.3. Emulación Acelerada de Condiciones](4.3.-Emulación-Acelerada-de-Condiciones) | ⬜ | Matriz de pruebas y resultados |
 | [4.4. Validación de la Fusión y los Umbrales](4.4.-Validación-de-la-Fusión-y-Umbrales) | 🟡 | Resultados en SIMULACIÓN; faltan las repeticiones y las pruebas en hardware |
-| [4.5. Pruebas de Notificación: Alarma y Tablero](4.5.-Pruebas-de-Notificación-Alarma-y-Tablero) | ⬜ | Matriz de pruebas y resultados |
-| [4.6. Robustez y Control de Acceso](4.6.-Robustez-y-Control-de-Acceso) | ⬜ | Matriz de pruebas y resultados |
+| [4.5. Pruebas de Notificación: Alarma y Tablero](4.5.-Pruebas-de-Notificación-Alarma-y-Tablero) | 🟡 | Resultados en SIMULACIÓN; faltan el buzzer, las latencias y las pruebas en hardware |
+| [4.6. Robustez y Control de Acceso](4.6.-Robustez-y-Control-de-Acceso) | 🟡 | Acceso verificado en SIMULACIÓN; faltan la pérdida de WLAN, el filtro de subred y la prueba de 24 h |
 | [4.7. Repetibilidad, Precisión y Consumo](4.7.-Repetibilidad-Precisión-y-Consumo) | ⬜ | Matriz de pruebas y resultados |
 | [4.8. Análisis de Resultados](4.8.-Análisis-de-Resultados) | ⬜ | Análisis, tras las pruebas |
 | [4.9. Autoevaluación del Protocolo de Pruebas](4.9.-Autoevaluación-del-Protocolo) | ⬜ | Autoevaluación, tras las pruebas |
