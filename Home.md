@@ -60,8 +60,8 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | :--- | :--- |
 | Wiki del Challenge #2 | En progreso (detalle por página abajo) |
 | Repositorio de código | [IoT-Challenge2-UniSabana](https://github.com/Majo7-613/IoT-Challenge2-UniSabana): firmware de los pasos 1 a 5, frontend del tablero, prueba unitaria de la fusión, servidor simulado del tablero con sus capturas y proyecto de Wokwi |
-| Firmware (ESP32 + FreeRTOS) | En desarrollo: pasos 1 a 5 de 6 implementados y compilados (tareas FreeRTOS, sensores, nivel, tendencia, VPD, ET0, fusión, LCD, buzzer, Wi-Fi, servidor web e histórico). Paso 6 (watchdog y robustez): No implementado en la entrega. Pendiente: ejecución en Wokwi y pruebas en hardware |
-| Simulación en Wokwi (ESP32) | En desarrollo: proyecto y escenarios automatizados en el repositorio, aún sin ejecutar. Pendiente: ejecución y enlace público |
+| Firmware (ESP32 + FreeRTOS) | En desarrollo: pasos 1 a 5 de 6 implementados y compilados (tareas FreeRTOS, sensores, nivel, tendencia, VPD, ET0, fusión, LCD, buzzer, Wi-Fi, servidor web e histórico). Paso 6 (watchdog y robustez): No implementado en la entrega. Pendiente: pruebas en hardware |
+| Simulación en Wokwi (ESP32) | Ejecutada en SIMULACIÓN el 05/10/2026: NORMAL, ADVERTENCIA, ALERTA, CRÍTICO y FALLA NIVEL observados. Falla del DHT22 en el simulador (librería DHTesp). Pendiente: enlace público y tablero en el navegador |
 | Prototipo integrado en carcasa | Pendiente: montaje (hasta el 08/10/2026) |
 | Banco de pruebas | Pendiente: ejecución con el prototipo físico |
 | Video del Challenge #2 | Pendiente: enlace |
@@ -103,7 +103,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [3.2. Implementación del Hardware](3.2.-Implementación-del-Hardware) | ⬜ | Montaje, mediciones y fotos |
 | [3.3. Implementación del Software](3.3.-Implementación-del-Software) | 🟡 | Prueba unitaria del paso 3 (paso 6: no implementado en la entrega) |
 | [3.4. Integración Hardware–Software](3.4.-Integración-Hardware-Software) | 🔴 | Reescritura tras la integración |
-| [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) | ⬜ | Ejecución de la simulación y enlace público |
+| [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) | 🟡 | Enlace público, tablero en el navegador y falla del DHT22 en el simulador |
 
 ### 4. Banco de Pruebas y Validación Experimental
 
@@ -112,7 +112,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [4.1. Protocolo de Pruebas](4.1.-Protocolo-de-Pruebas) | 🟡 | Instrumentos disponibles (Simón) y aprobación de los criterios propuestos |
 | [4.2. Calibración de Sensores](4.2.-Calibración-de-Sensores) | ⬜ | Matriz de pruebas y resultados |
 | [4.3. Emulación Acelerada de Condiciones](4.3.-Emulación-Acelerada-de-Condiciones) | ⬜ | Matriz de pruebas y resultados |
-| [4.4. Validación de la Fusión y los Umbrales](4.4.-Validación-de-la-Fusión-y-Umbrales) | 🟡 | Parámetros de demostración definidos; falta la matriz de pruebas y los resultados |
+| [4.4. Validación de la Fusión y los Umbrales](4.4.-Validación-de-la-Fusión-y-Umbrales) | 🟡 | Resultados en SIMULACIÓN; faltan las repeticiones, la ALERTA por temperatura y las pruebas en hardware |
 | [4.5. Pruebas de Notificación: Alarma y Tablero](4.5.-Pruebas-de-Notificación-Alarma-y-Tablero) | ⬜ | Matriz de pruebas y resultados |
 | [4.6. Robustez y Control de Acceso](4.6.-Robustez-y-Control-de-Acceso) | ⬜ | Matriz de pruebas y resultados |
 | [4.7. Repetibilidad, Precisión y Consumo](4.7.-Repetibilidad-Precisión-y-Consumo) | ⬜ | Matriz de pruebas y resultados |
