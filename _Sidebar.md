@@ -59,8 +59,6 @@
 
 **7. Uso de IA**
 - [7.1 Herramientas](7.1.-Herramientas-de-IA-Consultadas)
-- [7.3 Validación](7.3.-Validación-de-las-Respuestas)
-- [7.4 Transcripción](7.4.-Transcripción-de-Instrucciones)
 
 **[8. Mejoras respecto al Ch1](8.-Mejoras-respecto-al-Challenge-1)**
 
