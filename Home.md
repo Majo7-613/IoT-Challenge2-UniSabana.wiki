@@ -60,7 +60,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | :--- | :--- |
 | Wiki del Challenge #2 | En progreso (detalle por página abajo) |
 | Repositorio de código | [IoT-Challenge2-UniSabana](https://github.com/Majo7-613/IoT-Challenge2-UniSabana): firmware de los pasos 1 a 5, frontend del tablero, prueba unitaria de la fusión, servidor simulado del tablero con sus capturas y proyecto de Wokwi |
-| Firmware (ESP32 + FreeRTOS) | En desarrollo: pasos 1 a 5 de 6 implementados y compilados (tareas FreeRTOS, sensores, nivel, tendencia, VPD, ET0, fusión, LCD, buzzer, Wi-Fi, servidor web e histórico). Pendiente: paso 6 (robustez), ejecución en Wokwi y pruebas en hardware |
+| Firmware (ESP32 + FreeRTOS) | En desarrollo: pasos 1 a 5 de 6 implementados y compilados (tareas FreeRTOS, sensores, nivel, tendencia, VPD, ET0, fusión, LCD, buzzer, Wi-Fi, servidor web e histórico). Paso 6 (watchdog y robustez): No implementado en la entrega. Pendiente: ejecución en Wokwi y pruebas en hardware |
 | Simulación en Wokwi (ESP32) | En desarrollo: proyecto y escenarios automatizados en el repositorio, aún sin ejecutar. Pendiente: ejecución y enlace público |
 | Prototipo integrado en carcasa | Pendiente: montaje (hasta el 08/10/2026) |
 | Banco de pruebas | Pendiente: ejecución con el prototipo físico |
@@ -82,13 +82,13 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | [2.2. Restricciones de Diseño](2.2.-Restricciones-de-Diseño) | 🟡 | Umbrales de campo, dimensiones del montaje y cotización |
 | [2.3. Criterios de Diseño](2.3.-Criterios-de-Diseño) | ✅ | Evidencia de verificación, tras las pruebas |
 | [2.4. Arquitectura General](2.4.-Arquitectura-General) | 🟡 | Circuito de manejo del buzzer (2.7) |
-| [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular) | ✅ | Estado del paso 6 del firmware, cuando se implemente |
+| [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular) | ✅ | — (paso 6: no implementado en la entrega) |
 | [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición) | ✅ | Verificación en hardware y en Wokwi, tras las pruebas |
 | [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🟡 | Geometría y umbrales de campo; verificación en el banco de pruebas |
 | [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🟡 | Verificación en Wokwi y en hardware |
 | [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | 🟡 | Capturas del tablero en el ESP32; verificación del control de acceso |
-| [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | 🟡 | Tiempos medidos; watchdog |
-| [2.6. Diagramas UML](2.6.-Diagramas-UML) | 🟡 | Robustez (paso 6) |
+| [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | 🟡 | Tiempos medidos (watchdog: no implementado en la entrega) |
+| [2.6. Diagramas UML](2.6.-Diagramas-UML) | ✅ | Verificación de lo implementado, tras las pruebas |
 | [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware) | ⬜ | Esquemático y fotos del montaje |
 | [2.8. Estándares de Ingeniería](2.8.-Estándares-de-Ingeniería) | ✅ | Evidencia de verificación, tras las pruebas |
 | [2.9. Viabilidad de la Propuesta](2.9.-Viabilidad-de-la-Propuesta) | 🟡 | Cotizar ESP32, resistencia de 2 kΩ, caja, piezas impresas y alimentación |
@@ -101,7 +101,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | :--- | :--- | :--- |
 | [3.1. Plataforma y Entorno de Desarrollo](3.1.-Plataforma-y-Entorno-de-Desarrollo) | 🟡 | Entorno de Pablo y Simón; librerías de la LCD y de JSON |
 | [3.2. Implementación del Hardware](3.2.-Implementación-del-Hardware) | ⬜ | Montaje, mediciones y fotos |
-| [3.3. Implementación del Software](3.3.-Implementación-del-Software) | 🟡 | Paso 6; prueba unitaria del paso 3 |
+| [3.3. Implementación del Software](3.3.-Implementación-del-Software) | 🟡 | Prueba unitaria del paso 3 (paso 6: no implementado en la entrega) |
 | [3.4. Integración Hardware–Software](3.4.-Integración-Hardware-Software) | 🔴 | Reescritura tras la integración |
 | [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) | ⬜ | Ejecución de la simulación y enlace público |
 
@@ -135,7 +135,7 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | :--- | :--- | :--- |
 | [6.1. Roles y Responsabilidades](6.1.-Roles-y-Responsabilidades) | 🟡 | Commits de Pablo y Simón desde sus cuentas |
 | [6.2. Contribuciones Individuales](6.2.-Contribuciones-Individuales) | 🟡 | Demás aportes de Pablo y Simón con evidencia; commits propios |
-| [6.3. Actas de Reunión y Coevaluación](6.3.-Actas-y-Coevaluación) | ⬜ | Actas y coevaluación |
+| [6.3. Actas de Reunión y Coevaluación](6.3.-Actas-y-Coevaluación) | 🟡 | Participantes y coevaluación por completar |
 
 ### 7. Declaración de Uso de Inteligencia Artificial
 
