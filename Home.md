@@ -34,7 +34,7 @@ A partir de estas variables el sistema calcula dos magnitudes relacionadas con l
 Una lógica de fusión clasifica el riesgo en cuatro estados de alerta (NORMAL, ADVERTENCIA, ALERTA y CRÍTICO) y notifica por dos vías:
 
 * **In situ:** pantalla LCD 20×4 y alarma sonora (buzzer). Las alertas in situ funcionan sin depender de la red.
-* **Tablero de control local:** servidor web embebido en el ESP32, conectado a la WLAN de la zona, con valor actual, histórico reciente y desactivación remota de la alarma física, y con acceso restringido a dispositivos autorizados. El control de acceso combina autenticación Digest, token por dispositivo y verificación de subred; está implementado y verificado en SIMULACIÓN (05/10/2026), salvo el filtro de subred; hardware: Pendiente (08/10). El prototipo no usa MQTT.
+* **Tablero de control local:** servidor web embebido en el ESP32, conectado a la WLAN de la zona, con valor actual, histórico reciente y desactivación remota de la alarma física, y con acceso restringido a dispositivos autorizados. El control de acceso combina autenticación Digest, token por dispositivo y verificación de subred; está implementado y verificado en SIMULACIÓN (05/10/2026), salvo el filtro de subred; hardware: Programado (banco de pruebas del 08/10/2026). El prototipo no usa MQTT.
 
 La medición se ejecuta en una tarea FreeRTOS despertada por la interrupción de un temporizador, separada del hilo que atiende el servidor web.
 
@@ -52,19 +52,19 @@ This wiki documents the prototype developed by Team 7 for Challenge #2 of the In
 
 ## Estado del Challenge #2
 
-Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redactada para el Challenge #2; solo quedan resultados o evidencias que dependen de las pruebas · 🟡 En progreso: redactada para el Challenge #2, con datos de diseño aún pendientes · ⬜ Esqueleto: estructura creada, contenido por redactar · 🔴 Por reescribir: conserva el texto del Challenge #1 y no describe el prototipo actual.
+Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redactada para el Challenge #2, con los resultados de SIMULACIÓN donde aplican · 🗓️ Programado 08/10: redactada, con el procedimiento y las tablas listas; sus resultados se registran en el banco de pruebas con el prototipo físico del 08/10/2026.
 
 ### Componentes
 
 | Componente | Estado |
 | :--- | :--- |
-| Wiki del Challenge #2 | En progreso (detalle por página abajo) |
-| Repositorio de código | [IoT-Challenge2-UniSabana](https://github.com/Majo7-613/IoT-Challenge2-UniSabana): firmware de los pasos 1 a 5, frontend del tablero, prueba unitaria de la fusión, servidor simulado del tablero con sus capturas y proyecto de Wokwi |
-| Firmware (ESP32 + FreeRTOS) | En desarrollo: pasos 1 a 5 de 6 implementados y compilados (tareas FreeRTOS, sensores, nivel, tendencia, VPD, ET0, fusión, LCD, buzzer, Wi-Fi, servidor web e histórico). Paso 6 (watchdog y robustez): No implementado en la entrega. Pendiente: pruebas en hardware |
-| Simulación en Wokwi (ESP32) | Ejecutada en SIMULACIÓN el 05/10/2026: NORMAL, ADVERTENCIA, ALERTA (por UV y por temperatura y VPD), CRÍTICO y FALLA NIVEL observados; la falla del DHT22 con DHTesp se resolvió cambiando a la librería de Adafruit. Tablero servido por el ESP32 simulado y LCD capturados. Pendiente: enlace público |
-| Prototipo integrado en carcasa | Pendiente: montaje (hasta el 08/10/2026) |
-| Banco de pruebas | Pendiente: ejecución con el prototipo físico |
-| Video del Challenge #2 | Pendiente: enlace |
+| Wiki del Challenge #2 | Redactada (detalle por página abajo) |
+| Repositorio de código | [IoT-Challenge2-UniSabana](https://github.com/Majo7-613/IoT-Challenge2-UniSabana): firmware de los pasos 1 a 5, frontend del tablero, 16 pruebas unitarias, servidor simulado del tablero con sus capturas y proyecto de Wokwi |
+| Firmware (ESP32 + FreeRTOS) | Pasos 1 a 5 de 6 implementados, compilados sin advertencias y verificados en SIMULACIÓN (tareas FreeRTOS, sensores, nivel, tendencia, VPD, ET0, fusión, LCD, buzzer, Wi-Fi, servidor web e histórico), con 16 pruebas unitarias superadas. Paso 6 (watchdog y robustez): No implementado en la entrega. Pruebas en el hardware: Programado (banco de pruebas del 08/10/2026) |
+| Simulación en Wokwi (ESP32) | Ejecutada en SIMULACIÓN el 05/10/2026: NORMAL, ADVERTENCIA, ALERTA (por UV y por temperatura y VPD), CRÍTICO y FALLA NIVEL observados; la falla del DHT22 con DHTesp se resolvió cambiando a la librería de Adafruit. Tablero servido por el ESP32 simulado y LCD capturados. El proyecto y sus escenarios están en el repositorio |
+| Prototipo integrado en carcasa | Diseño en [2.11](2.11.-Producto-Terminado-e-Instalación); montaje: Programado (banco de pruebas del 08/10/2026) |
+| Banco de pruebas | Protocolo en [4.1](4.1.-Protocolo-de-Pruebas); ejecución con el prototipo físico: Programado (banco de pruebas del 08/10/2026) |
+| Video del Challenge #2 | Se enlaza en [Entregables](#entregables) al publicarse, según el calendario del curso |
 
 ### 1. Contextualización y Motivación
 
@@ -72,86 +72,86 @@ Estado de cada página según su contenido actual. Leyenda: ✅ Completa: redact
 | :--- | :--- | :--- |
 | [1.1. Problemática en Sabana Centro](1.1.-Problemática-en-Sabana-Centro) | ✅ | — |
 | [1.2. Justificación de la Solución IoT](1.2.-Justificación-de-la-Solución-IoT) | ✅ | — |
-| [1.3. Pregunta Guía y Objetivos](1.3.-Pregunta-Guía-y-Objetivos) | ✅ | Resultado de cada meta, tras las pruebas |
+| [1.3. Pregunta Guía y Objetivos](1.3.-Pregunta-Guía-y-Objetivos) | ✅ | — |
 
 ### 2. Diseño de la Solución
 
 | Página | Estado | Qué falta |
 | :--- | :--- | :--- |
-| [2.1. Requerimientos del Sistema](2.1.-Requerimientos-del-Sistema) | ✅ | Evidencia de verificación de cada requisito, tras las pruebas |
-| [2.2. Restricciones de Diseño](2.2.-Restricciones-de-Diseño) | 🟡 | Umbrales de campo, dimensiones del montaje y cotización |
-| [2.3. Criterios de Diseño](2.3.-Criterios-de-Diseño) | ✅ | Evidencia de verificación, tras las pruebas |
-| [2.4. Arquitectura General](2.4.-Arquitectura-General) | 🟡 | Circuito de manejo del buzzer (2.7) |
-| [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular) | ✅ | — (paso 6: no implementado en la entrega) |
-| [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición) | ✅ | Verificación en hardware y en Wokwi, tras las pruebas |
-| [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | 🟡 | Geometría y umbrales de campo; verificación en el banco de pruebas |
-| [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | 🟡 | Verificación en Wokwi y en hardware |
-| [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | 🟡 | Verificación en el hardware (tablero y control de acceso verificados en SIMULACIÓN) |
-| [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | 🟡 | Tiempos medidos (watchdog: no implementado en la entrega) |
-| [2.6. Diagramas UML](2.6.-Diagramas-UML) | ✅ | Verificación de lo implementado, tras las pruebas |
-| [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware) | ⬜ | Esquemático y fotos del montaje |
-| [2.8. Estándares de Ingeniería](2.8.-Estándares-de-Ingeniería) | ✅ | Evidencia de verificación, tras las pruebas |
-| [2.9. Viabilidad de la Propuesta](2.9.-Viabilidad-de-la-Propuesta) | 🟡 | Cotizar ESP32, resistencia de 2 kΩ, caja, piezas impresas y alimentación |
-| [2.10. Modelo de Negocio](2.10.-Modelo-de-Negocio) | 🟡 | Costo por nodo y validación con clientes |
-| [2.11. Producto Terminado e Instalación](2.11.-Producto-Terminado-e-Instalación) | ⬜ | Producto terminado, tras el montaje |
+| [2.1. Requerimientos del Sistema](2.1.-Requerimientos-del-Sistema) | ✅ | — |
+| [2.2. Restricciones de Diseño](2.2.-Restricciones-de-Diseño) | ✅ | — |
+| [2.3. Criterios de Diseño](2.3.-Criterios-de-Diseño) | ✅ | — |
+| [2.4. Arquitectura General](2.4.-Arquitectura-General) | ✅ | — |
+| [2.5. Desarrollo Modular](2.5.-Desarrollo-Modular) | ✅ | — |
+| [2.5.1. Sensores y Adquisición](2.5.1.-Sensores-y-Adquisición) | ✅ | — |
+| [2.5.2. Procesamiento y Lógica de Fusión](2.5.2.-Procesamiento-y-Lógica-de-Fusión) | ✅ | — |
+| [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) | ✅ | — |
+| [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) | ✅ | — |
+| [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) | ✅ | — |
+| [2.6. Diagramas UML](2.6.-Diagramas-UML) | ✅ | — |
+| [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware) | 🗓️ | Resultados del banco de pruebas del 08/10/2026 |
+| [2.8. Estándares de Ingeniería](2.8.-Estándares-de-Ingeniería) | ✅ | — |
+| [2.9. Viabilidad de la Propuesta](2.9.-Viabilidad-de-la-Propuesta) | ✅ | — |
+| [2.10. Modelo de Negocio](2.10.-Modelo-de-Negocio) | ✅ | — |
+| [2.11. Producto Terminado e Instalación](2.11.-Producto-Terminado-e-Instalación) | 🗓️ | Resultados del banco de pruebas del 08/10/2026 |
 
 ### 3. Implementación y Prototipado
 
 | Página | Estado | Qué falta |
 | :--- | :--- | :--- |
-| [3.1. Plataforma y Entorno de Desarrollo](3.1.-Plataforma-y-Entorno-de-Desarrollo) | 🟡 | Entorno de Pablo y Simón; librerías de la LCD y de JSON |
-| [3.2. Implementación del Hardware](3.2.-Implementación-del-Hardware) | ⬜ | Montaje, mediciones y fotos |
-| [3.3. Implementación del Software](3.3.-Implementación-del-Software) | 🟡 | Prueba unitaria del paso 3 (paso 6: no implementado en la entrega) |
-| [3.4. Integración Hardware–Software](3.4.-Integración-Hardware-Software) | 🔴 | Reescritura tras la integración |
-| [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) | 🟡 | Enlace público |
+| [3.1. Plataforma y Entorno de Desarrollo](3.1.-Plataforma-y-Entorno-de-Desarrollo) | ✅ | — |
+| [3.2. Implementación del Hardware](3.2.-Implementación-del-Hardware) | 🗓️ | Resultados del banco de pruebas del 08/10/2026 |
+| [3.3. Implementación del Software](3.3.-Implementación-del-Software) | ✅ | — |
+| [3.4. Integración Hardware–Software](3.4.-Integración-Hardware-Software) | 🗓️ | Resultados del banco de pruebas del 08/10/2026 |
+| [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) | ✅ | — |
 
 ### 4. Banco de Pruebas y Validación Experimental
 
 | Página | Estado | Qué falta |
 | :--- | :--- | :--- |
-| [4.1. Protocolo de Pruebas](4.1.-Protocolo-de-Pruebas) | 🟡 | Instrumentos disponibles (Simón) y aprobación de los criterios propuestos |
-| [4.2. Calibración de Sensores](4.2.-Calibración-de-Sensores) | ⬜ | Matriz de pruebas y resultados |
-| [4.3. Emulación Acelerada de Condiciones](4.3.-Emulación-Acelerada-de-Condiciones) | ⬜ | Matriz de pruebas y resultados |
-| [4.4. Validación de la Fusión y los Umbrales](4.4.-Validación-de-la-Fusión-y-Umbrales) | 🟡 | Resultados en SIMULACIÓN; faltan las repeticiones y las pruebas en hardware |
-| [4.5. Pruebas de Notificación: Alarma y Tablero](4.5.-Pruebas-de-Notificación-Alarma-y-Tablero) | 🟡 | Resultados en SIMULACIÓN; faltan el buzzer, las latencias y las pruebas en hardware |
-| [4.6. Robustez y Control de Acceso](4.6.-Robustez-y-Control-de-Acceso) | 🟡 | Acceso verificado en SIMULACIÓN; faltan la pérdida de WLAN, el filtro de subred y la prueba de 24 h |
-| [4.7. Repetibilidad, Precisión y Consumo](4.7.-Repetibilidad-Precisión-y-Consumo) | ⬜ | Matriz de pruebas y resultados |
-| [4.8. Análisis de Resultados](4.8.-Análisis-de-Resultados) | ⬜ | Análisis, tras las pruebas |
-| [4.9. Autoevaluación del Protocolo de Pruebas](4.9.-Autoevaluación-del-Protocolo) | ⬜ | Autoevaluación, tras las pruebas |
+| [4.1. Protocolo de Pruebas](4.1.-Protocolo-de-Pruebas) | ✅ | — |
+| [4.2. Calibración de Sensores](4.2.-Calibración-de-Sensores) | 🗓️ | Resultados del banco de pruebas del 08/10/2026 |
+| [4.3. Emulación Acelerada de Condiciones](4.3.-Emulación-Acelerada-de-Condiciones) | 🗓️ | Resultados del banco de pruebas del 08/10/2026 |
+| [4.4. Validación de la Fusión y los Umbrales](4.4.-Validación-de-la-Fusión-y-Umbrales) | ✅ | — |
+| [4.5. Pruebas de Notificación: Alarma y Tablero](4.5.-Pruebas-de-Notificación-Alarma-y-Tablero) | ✅ | — |
+| [4.6. Robustez y Control de Acceso](4.6.-Robustez-y-Control-de-Acceso) | ✅ | — |
+| [4.7. Repetibilidad, Precisión y Consumo](4.7.-Repetibilidad-Precisión-y-Consumo) | 🗓️ | Resultados del banco de pruebas del 08/10/2026 |
+| [4.8. Análisis de Resultados](4.8.-Análisis-de-Resultados) | 🗓️ | Resultados del banco de pruebas del 08/10/2026 |
+| [4.9. Autoevaluación del Protocolo de Pruebas](4.9.-Autoevaluación-del-Protocolo) | 🗓️ | Resultados del banco de pruebas del 08/10/2026 |
 
 ### 5. Innovación, Conclusiones y Trabajo Futuro
 
 | Página | Estado | Qué falta |
 | :--- | :--- | :--- |
-| [5.1. Innovación de la Solución](5.1.-Innovación-de-la-Solución) | ✅ | Verificación de cada aporte, tras las pruebas |
-| [5.2. Conclusiones](5.2.-Conclusiones) | ✅ | Conclusiones de resultados, tras las pruebas |
-| [5.3. Retos Presentados](5.3.-Retos-Presentados) | 🟡 | Retos de hardware (Simón) y de firmware (Pablo) |
-| [5.4. Limitaciones](5.4.-Limitaciones) | 🟡 | Decisión sobre la adaptación eléctrica del sensor de nivel |
+| [5.1. Innovación de la Solución](5.1.-Innovación-de-la-Solución) | ✅ | — |
+| [5.2. Conclusiones](5.2.-Conclusiones) | ✅ | — |
+| [5.3. Retos Presentados](5.3.-Retos-Presentados) | ✅ | — |
+| [5.4. Limitaciones](5.4.-Limitaciones) | ✅ | — |
 | [5.5. Trabajo Futuro](5.5.-Trabajo-Futuro) | ✅ | — |
 
 ### 6. Gestión del Proyecto y Trabajo en Equipo
 
 | Página | Estado | Qué falta |
 | :--- | :--- | :--- |
-| [6.1. Roles y Responsabilidades](6.1.-Roles-y-Responsabilidades) | 🟡 | Commits de Pablo y Simón desde sus cuentas |
-| [6.2. Contribuciones Individuales](6.2.-Contribuciones-Individuales) | 🟡 | Demás aportes de Pablo y Simón con evidencia; commits propios |
-| [6.3. Actas de Reunión y Coevaluación](6.3.-Actas-y-Coevaluación) | 🟡 | Participantes y coevaluación por completar |
+| [6.1. Roles y Responsabilidades](6.1.-Roles-y-Responsabilidades) | ✅ | — |
+| [6.2. Contribuciones Individuales](6.2.-Contribuciones-Individuales) | ✅ | — |
+| [6.3. Actas de Reunión y Coevaluación](6.3.-Actas-y-Coevaluación) | ✅ | — |
 
 ### 7. Declaración de Uso de Inteligencia Artificial
 
 | Página | Estado | Qué falta |
 | :--- | :--- | :--- |
-| [7.1. Herramientas de IA Consultadas](7.1.-Herramientas-de-IA-Consultadas) | 🟡 | Herramientas de Pablo y Simón; proporción del trabajo asistido |
-| [7.2. Prompts e Instrucciones](7.2.-Prompts-e-Instrucciones) | 🟡 | Ejemplos de Pablo y Simón |
-| [7.3. Validación de las Respuestas](7.3.-Validación-de-las-Respuestas) | 🟡 | Prácticas de validación de Pablo y Simón |
+| [7.1. Herramientas de IA Consultadas](7.1.-Herramientas-de-IA-Consultadas) | ✅ | — |
+| [7.2. Prompts e Instrucciones](7.2.-Prompts-e-Instrucciones) | ✅ | — |
+| [7.3. Validación de las Respuestas](7.3.-Validación-de-las-Respuestas) | ✅ | — |
 
 ### 8. Mejoras, 9. Anexos y Referencias
 
 | Página | Estado | Qué falta |
 | :--- | :--- | :--- |
-| [8. Mejoras respecto al Challenge #1](8.-Mejoras-respecto-al-Challenge-1) | 🟡 | Evidencia de H3, H4, H7 y H11, tras las pruebas, el montaje y las actas |
-| [9. Anexos: código, esquemáticos y datos](9.-Anexos) | 🟡 | Esquemático, CAD, datos de pruebas, registros de Wokwi y video |
-| [Referencias Bibliográficas](Referencias-Bibliográficas) | ✅ | Se amplía con cada página nueva |
+| [8. Mejoras respecto al Challenge #1](8.-Mejoras-respecto-al-Challenge-1) | ✅ | — |
+| [9. Anexos: código, esquemáticos y datos](9.-Anexos) | ✅ | — |
+| [Referencias Bibliográficas](Referencias-Bibliográficas) | ✅ | — |
 
 ## Estructura de la documentación
 
@@ -181,4 +181,4 @@ La Wiki sigue el orden de los entregables del enunciado. El video (ítem 8) y la
 | **Pablo Andrés Tamayo González** | Todo el software; coordina la carcasa y el modelo 3D | [@ItsN3M3515](https://github.com/ItsN3M3515) |
 | **María José Almanza Caviedes** | Documentación y Wiki, frontend del tablero web, modelo de negocio y datos IDEAM | [@Majo7-613](https://github.com/Majo7-613) |
 
-Versión evaluada del Challenge #1: [Wiki del Challenge #1](https://github.com/Majo7-613/IoT-Challenge1-UniSabana/wiki). Las correcciones frente a esa entrega están en el [capítulo 8](8.-Mejoras-respecto-al-Challenge-1).
+Versión evaluada del Challenge #1: el código y la simulación están en [legacy-ch1/](https://github.com/Majo7-613/IoT-Challenge2-UniSabana/tree/main/legacy-ch1) del repositorio, y el texto de la Wiki evaluada se conserva en la etiqueta `ch1-final` del repositorio de la Wiki (`git clone https://github.com/Majo7-613/IoT-Challenge2-UniSabana.wiki.git` y `git checkout ch1-final`). Las correcciones frente a esa entrega están en el [capítulo 8](8.-Mejoras-respecto-al-Challenge-1).
