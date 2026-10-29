@@ -1,9 +1,9 @@
-# Monitoreo IoT de Recursos Hídricos en Sabana Centro — Challenge #2
+# Monitoreo IoT de Recursos Hídricos en Sabana Centro — Challenge #3
 
 [![MCU](https://img.shields.io/badge/MCU-ESP32--DevKitC%20V4-blue.svg)](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html)
 [![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS-green.svg)](https://www.freertos.org/)
 
-Wiki del **Equipo 7** para el **Challenge #2** del curso Internet de las Cosas (2026-2), Universidad de La Sabana. Documenta el diseño, la implementación y la validación de un prototipo IoT de bajo costo que monitorea el nivel de agua y variables meteorológicas en un punto de almacenamiento de Sabana Centro (Cundinamarca) y alerta a la comunidad y a las autoridades locales ante condiciones de desabastecimiento.
+Wiki del **Equipo 7** para el **Challenge #3** del curso Internet de las Cosas (2026-2), Universidad de La Sabana. Documenta el diseño, la implementación y la validación de un prototipo IoT de bajo costo que monitorea el nivel de agua y variables meteorológicas en un punto de almacenamiento de Sabana Centro (Cundinamarca) y alerta a la comunidad y a las autoridades locales ante condiciones de desabastecimiento.
 
 ## Resumen general
 
@@ -34,7 +34,7 @@ Las redes institucionales no tienen la densidad necesaria para vigilar cada tanq
 
 ## Abstract (English)
 
-This wiki documents the prototype developed by Team 7 for Challenge #2 of the Internet of Things course at Universidad de La Sabana. The ESP32-based node monitors water level, air temperature, relative humidity, atmospheric pressure and UV radiation at a water storage point in Sabana Centro (Cundinamarca, Colombia). It computes the vapour pressure deficit as a real-time indicator of evaporative demand and a daily Hargreaves-Samani estimate of reference evapotranspiration. A fusion logic with hysteresis classifies the risk into four alert states. Alerts are issued on site, through an LCD and a buzzer that do not depend on the network, and on an access-restricted dashboard served by the ESP32 over the local WLAN, without MQTT. The design, the firmware and the dashboard were validated in simulation, with 16 unit tests and Wokwi scenarios covering every alert state.
+This wiki documents the prototype developed by Team 7 for Challenge #3 of the Internet of Things course at Universidad de La Sabana. The ESP32-based node monitors water level, air temperature, relative humidity, atmospheric pressure and UV radiation at a water storage point in Sabana Centro (Cundinamarca, Colombia). It computes the vapour pressure deficit as a real-time indicator of evaporative demand and a daily Hargreaves-Samani estimate of reference evapotranspiration. A fusion logic with hysteresis classifies the risk into four alert states. Alerts are issued on site, through an LCD and a buzzer that do not depend on the network, and on an access-restricted dashboard served by the ESP32 over the local WLAN, without MQTT. The design, the firmware and the dashboard were validated in simulation, with 16 unit tests and Wokwi scenarios covering every alert state.
 
 ---
 
