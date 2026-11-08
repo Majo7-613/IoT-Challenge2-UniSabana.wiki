@@ -54,15 +54,15 @@ Las referencias siguen el formato IEEE y se numeran en el orden en que se citan 
 
 [27] A. Banks y R. Gupta, Eds., "MQTT Version 3.1.1," OASIS Standard, 29 oct. 2014. [En línea]. Disponible: http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html
 
-[28] R. A. Light, "Mosquitto: server and client implementation of the MQTT protocol," *Journal of Open Source Software*, vol. 2, no. 13, p. 265, 2017, doi: 10.21105/joss.00265.
+[28] E. Rescorla, "The Transport Layer Security (TLS) Protocol Version 1.3," RFC 8446, IETF, ago. 2018. [En línea]. Disponible: https://www.rfc-editor.org/rfc/rfc8446
 
-[29] Espressif Systems, "ESP-MQTT," *ESP-IDF Programming Guide*, v4.4. [En línea]. Disponible: https://docs.espressif.com/projects/esp-idf/en/v4.4/esp32/api-reference/protocols/mqtt.html
+[29] Ubidots, "How many dots can I send with Ubidots STEM?," Ubidots Help Center, 26 sep. 2024. [En línea]. Disponible: https://help.ubidots.com/en/articles/636666-how-many-dots-can-i-send-with-ubidots-stem
 
-[30] E. Rescorla, "The Transport Layer Security (TLS) Protocol Version 1.3," RFC 8446, IETF, ago. 2018. [En línea]. Disponible: https://www.rfc-editor.org/rfc/rfc8446
+[30] R. A. Light, "Mosquitto: server and client implementation of the MQTT protocol," *Journal of Open Source Software*, vol. 2, no. 13, p. 265, 2017, doi: 10.21105/joss.00265.
 
 [31] Ubidots, "Plans & Billing: What is the difference between Ubidots and Ubidots STEM?," Ubidots Help Center, 26 feb. 2025. [En línea]. Disponible: https://help.ubidots.com/en/articles/639806-plans-billing-what-is-the-difference-between-ubidots-and-ubidots-stem
 
-[32] Ubidots, "How many dots can I send with Ubidots STEM?," Ubidots Help Center, 26 sep. 2024. [En línea]. Disponible: https://help.ubidots.com/en/articles/636666-how-many-dots-can-i-send-with-ubidots-stem
+[32] Espressif Systems, "ESP-MQTT," *ESP-IDF Programming Guide*, v4.4. [En línea]. Disponible: https://docs.espressif.com/projects/esp-idf/en/v4.4/esp32/api-reference/protocols/mqtt.html
 
 [33] F. T. Liu, K. M. Ting y Z.-H. Zhou, "Isolation forest," en *Proc. 8th IEEE Int. Conf. Data Mining (ICDM)*, Pisa, Italia, 2008, pp. 413–422, doi: 10.1109/ICDM.2008.17.
 
