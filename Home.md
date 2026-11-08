@@ -71,6 +71,10 @@ This wiki documents the prototype developed by Team 7 for Challenge #3 of the In
 | [2.5.3. Notificación y Alarma In Situ](2.5.3.-Notificación-y-Alarma-In-Situ) |
 | [2.5.4. Tablero de Control Web](2.5.4.-Tablero-de-Control-Web) |
 | [2.5.5. Concurrencia y Tiempo Real](2.5.5.-Concurrencia-y-Tiempo-Real) |
+| [2.5.6. Comunicación MQTT](2.5.6.-Comunicación-MQTT) |
+| [2.5.7. Gateway y Base de Datos](2.5.7.-Gateway-y-Base-de-Datos) |
+| [2.5.8. Tablero Global en Ubidots](2.5.8.-Tablero-Global-en-Ubidots) |
+| [2.5.9. Módulo de Inteligencia Artificial](2.5.9.-Módulo-de-Inteligencia-Artificial) |
 | [2.6. Diagramas UML](2.6.-Diagramas-UML) |
 | [2.7. Esquemático e Interconexiones Hardware](2.7.-Esquemático-e-Interconexiones-Hardware) |
 | [2.8. Estándares de Ingeniería](2.8.-Estándares-de-Ingeniería) |
