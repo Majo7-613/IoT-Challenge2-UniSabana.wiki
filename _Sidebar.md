@@ -37,7 +37,7 @@
 - [3.4 Integración](3.4.-Integración-Hardware-Software)
 - [3.5 Wokwi](3.5.-Entorno-de-Simulación-Wokwi)
 
-**4. Banco de pruebas en simulación**
+**4. Banco de pruebas**
 - [4.1 Protocolo](4.1.-Protocolo-de-Pruebas)
 - [4.2 Modelos de cálculo](4.2.-Verificación-de-los-Modelos-de-Cálculo)
 - [4.3 Escenarios en Wokwi](4.3.-Escenarios-de-Simulación-en-Wokwi)
@@ -47,6 +47,7 @@
 - [4.7 Repetibilidad y desempeño](4.7.-Repetibilidad-y-Desempeño)
 - [4.8 Análisis](4.8.-Análisis-de-Resultados)
 - [4.9 Autoevaluación](4.9.-Autoevaluación-del-Protocolo)
+- [4.10 Prototipo físico](4.10.-Pruebas-con-el-Prototipo-Físico)
 
 **5. Conclusiones**
 - [5.1 Innovación](5.1.-Innovación-de-la-Solución)
