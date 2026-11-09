@@ -46,7 +46,9 @@ This wiki documents the prototype developed by Team 7 for Challenge #3 of the In
 | Repositorio de código | [IoT-Challenge2-UniSabana](https://github.com/Majo7-613/IoT-Challenge2-UniSabana) |
 | Firmware (ESP32 + FreeRTOS) | [firmware/](https://github.com/Majo7-613/IoT-Challenge2-UniSabana/tree/main/firmware) |
 | Simulación en Wokwi | [simulation/wokwi/](https://github.com/Majo7-613/IoT-Challenge2-UniSabana/tree/main/simulation/wokwi) y [3.5](3.5.-Entorno-de-Simulación-Wokwi) |
-| Banco de pruebas en simulación | [Capítulo 4](4.1.-Protocolo-de-Pruebas) |
+| Banco de pruebas | [Capítulo 4](4.1.-Protocolo-de-Pruebas) |
+| Video del Challenge #3 | [Video]([enlace al video]) |
+| Tablero global (Ubidots) | Acceso solo con inicio de sesión de la cuenta del equipo ([2.5.8](2.5.8.-Tablero-Global-en-Ubidots)) |
 
 ## Índice de la documentación
 
@@ -93,7 +95,7 @@ This wiki documents the prototype developed by Team 7 for Challenge #3 of the In
 | [3.4. Integración Hardware–Software](3.4.-Integración-Hardware-Software) |
 | [3.5. Entorno de Simulación Wokwi](3.5.-Entorno-de-Simulación-Wokwi) |
 
-### 4. Banco de Pruebas en Simulación
+### 4. Banco de Pruebas
 
 | Página |
 | :--- |
@@ -106,6 +108,7 @@ This wiki documents the prototype developed by Team 7 for Challenge #3 of the In
 | [4.7. Repetibilidad y Desempeño](4.7.-Repetibilidad-y-Desempeño) |
 | [4.8. Análisis de Resultados](4.8.-Análisis-de-Resultados) |
 | [4.9. Autoevaluación del Protocolo de Pruebas](4.9.-Autoevaluación-del-Protocolo) |
+| [4.10. Pruebas con el Prototipo Físico](4.10.-Pruebas-con-el-Prototipo-Físico) |
 
 ### 5. Innovación, Conclusiones y Trabajo Futuro
 
@@ -147,12 +150,12 @@ La Wiki sigue el orden de los entregables del enunciado.
 | :--- | :--- |
 | 1. Resumen, motivación, justificación y estructura | Esta página y capítulo 1 |
 | 2. Solución propuesta | Capítulo 2 |
-| 3. Configuración experimental, banco de pruebas, resultados y análisis | Capítulos 3 y 4 (4.1 a 4.8) |
+| 3. Configuración experimental, banco de pruebas, resultados y análisis | Capítulos 3 y 4 (4.1 a 4.8 y 4.10) |
 | 4. Autoevaluación del protocolo de pruebas | 4.9 |
 | 5. Conclusiones, retos, trabajo futuro y referencias | Capítulo 5 y Referencias |
 | 6. Mejoras respecto al Challenge #1 | Capítulo 8 |
 | 7. Anexos | Capítulo 9 |
-| 8. Video | Archivo MP4 entregado en Teams |
+| 8. Video | [Video del Challenge #3]([enlace al video]) |
 | 9. Roles, actividades y contribuciones | Capítulo 6 |
 | 10. Simulación en Wokwi | [Entregables](#entregables) y sección 3.5 |
 | 11. Declaración de uso de IA | Capítulo 7 |
