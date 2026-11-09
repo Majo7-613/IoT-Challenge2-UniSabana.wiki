@@ -45,6 +45,7 @@ This wiki documents the prototype developed by Team 7 for Challenge #3 of the In
 | :--- | :--- |
 | Repositorio de código | [IoT-Challenge2-UniSabana](https://github.com/Majo7-613/IoT-Challenge2-UniSabana) |
 | Firmware (ESP32 + FreeRTOS) | [firmware/](https://github.com/Majo7-613/IoT-Challenge2-UniSabana/tree/main/firmware) |
+| Gateway y módulo de IA (Raspberry Pi 5) | [gateway/](https://github.com/Majo7-613/IoT-Challenge2-UniSabana/tree/main/gateway) y [2.5.7](2.5.7.-Gateway-y-Base-de-Datos) |
 | Simulación en Wokwi | [simulation/wokwi/](https://github.com/Majo7-613/IoT-Challenge2-UniSabana/tree/main/simulation/wokwi) y [3.5](3.5.-Entorno-de-Simulación-Wokwi) |
 | Banco de pruebas | [Capítulo 4](4.1.-Protocolo-de-Pruebas) |
 | Video del Challenge #3 | [Video]([enlace al video]) |
