@@ -109,7 +109,6 @@ This wiki documents the prototype developed by Team 7 for Challenge #3 of the In
 | [4.7. Repetibilidad y Desempeño](4.7.-Repetibilidad-y-Desempeño) |
 | [4.8. Análisis de Resultados](4.8.-Análisis-de-Resultados) |
 | [4.9. Autoevaluación del Protocolo de Pruebas](4.9.-Autoevaluación-del-Protocolo) |
-| [4.10. Pruebas con el Prototipo Físico](4.10.-Pruebas-con-el-Prototipo-Físico) |
 
 ### 5. Innovación, Conclusiones y Trabajo Futuro
 
@@ -151,7 +150,7 @@ La Wiki sigue el orden de los entregables del enunciado.
 | :--- | :--- |
 | 1. Resumen, motivación, justificación y estructura | Esta página y capítulo 1 |
 | 2. Solución propuesta | Capítulo 2 |
-| 3. Configuración experimental, banco de pruebas, resultados y análisis | Capítulos 3 y 4 (4.1 a 4.8 y 4.10) |
+| 3. Configuración experimental, banco de pruebas, resultados y análisis | Capítulos 3 y 4 (4.1 a 4.8) |
 | 4. Autoevaluación del protocolo de pruebas | 4.9 |
 | 5. Conclusiones, retos, trabajo futuro y referencias | Capítulo 5 y Referencias |
 | 6. Mejoras respecto al Challenge #1 | Capítulo 8 |
