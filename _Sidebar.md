@@ -47,7 +47,6 @@
 - [4.7 Repetibilidad y desempeño](4.7.-Repetibilidad-y-Desempeño)
 - [4.8 Análisis](4.8.-Análisis-de-Resultados)
 - [4.9 Autoevaluación](4.9.-Autoevaluación-del-Protocolo)
-- [4.10 Prototipo físico](4.10.-Pruebas-con-el-Prototipo-Físico)
 
 **5. Conclusiones**
 - [5.1 Innovación](5.1.-Innovación-de-la-Solución)
